@@ -5953,6 +5953,15 @@
 "y": 2026
 }
 ],
+"q:hunger games lalba sulla mietitura": [
+{
+"id": "tt32558705",
+"l": "The Hunger Games: Sunrise on the Reaping",
+"q": "movie",
+"s": "Joseph Zada, Jesse Plemons",
+"y": 2026
+}
+],
 "q:i diavoli the devils": [
 {
 "id": "nm0802875",
@@ -14915,6 +14924,64 @@
 "q": null,
 "s": "Soundtrack, Tåg 56 (1943)",
 "y": null
+}
+],
+"q:ti presento i fotter": [
+{
+"id": "/family-entertainment-guide/",
+"l": "Holiday Watch Guide",
+"q": null,
+"s": "Movies and shows to celebrate the holiday season",
+"y": null
+},
+{
+"id": "tt34966140",
+"l": "Focker In-Law",
+"q": "movie",
+"s": "Robert De Niro, Ben Stiller",
+"y": 2026
+},
+{
+"id": "tt0212338",
+"l": "Meet the Parents",
+"q": "movie",
+"s": "Ben Stiller, Robert De Niro",
+"y": 2000
+},
+{
+"id": "tt0367279",
+"l": "Arrested Development",
+"q": "tvSeries",
+"s": "Jason Bateman, Michael Cera",
+"y": 2003
+},
+{
+"id": "tt8522006",
+"l": "Happiest Season",
+"q": "movie",
+"s": "Kristen Stewart, Mackenzie Davis",
+"y": 2020
+},
+{
+"id": "tt20879602",
+"l": "Maybe I Do",
+"q": "movie",
+"s": "Diane Keaton, William H. Macy",
+"y": 2023
+},
+{
+"id": "tt4191580",
+"l": "Meet the Blacks",
+"q": "movie",
+"s": "Mike Epps, Zulay Henao",
+"y": 2016
+},
+{
+"id": "tt7524444",
+"l": "The House Next Door: Meet the Blacks 2",
+"q": "movie",
+"s": "Mike Epps, Katt Williams",
+"y": 2021
 }
 ],
 "q:ti west": [
