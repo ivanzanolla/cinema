@@ -1125,6 +1125,64 @@
 "y": null
 }
 ],
+"q:austin butler": [
+{
+"id": "nm2581521",
+"l": "Austin Butler",
+"q": null,
+"s": "Actor, Elvis (2022)",
+"y": null
+},
+{
+"id": "tt29282104",
+"l": "YSL: MYSLF x Austin Butler",
+"q": "short",
+"s": "Austin Butler",
+"y": 2023
+},
+{
+"id": "nm16042099",
+"l": "Austin Butler",
+"q": null,
+"s": "Actor, The Intruder (2024)",
+"y": null
+},
+{
+"id": "nm6647987",
+"l": "Austin Butler",
+"q": null,
+"s": "Actor, Fragments of Time (2014)",
+"y": null
+},
+{
+"id": "nm8854319",
+"l": "Austin Butler",
+"q": null,
+"s": "Actor, Watermelon Pink (2017)",
+"y": null
+},
+{
+"id": "nm9353821",
+"l": "Austin Lawrence Butler",
+"q": null,
+"s": "Production Finance and Accounting, Vinyl (2016)",
+"y": null
+},
+{
+"id": "nm11441406",
+"l": "Andrew Austin Butler",
+"q": null,
+"s": "Stunts, The Racer (2020)",
+"y": null
+},
+{
+"id": "nm7743463",
+"l": "Austin Butler",
+"q": null,
+"s": null,
+"y": null
+}
+],
 "q:barret oliver": [
 {
 "id": "nm0646768",
@@ -1239,6 +1297,64 @@
 "q": null,
 "s": "Producer, Ceux d'en face (2000)",
 "y": null
+}
+],
+"q:behemoth": [
+{
+"id": "tt36415529",
+"l": "Behemoth!",
+"q": "movie",
+"s": "Pedro Pascal, Erik Griffin",
+"y": 2026
+},
+{
+"id": "tt1566486",
+"l": "Behemoth",
+"q": "tvMovie",
+"s": "Ed Quinn, Pascale Hutton",
+"y": 2011
+},
+{
+"id": "tt30177506",
+"l": "The Behemoth",
+"q": "movie",
+"s": "Beatrice Fletcher, Johnny Vivash",
+"y": 2025
+},
+{
+"id": "tt11146072",
+"l": "Behemoth",
+"q": "movie",
+"s": "Josh Eisenberg, Paul Statman",
+"y": 2021
+},
+{
+"id": "tt4901304",
+"l": "Behemoth",
+"q": "movie",
+"s": "",
+"y": 2015
+},
+{
+"id": "tt0052611",
+"l": "The Giant Behemoth",
+"q": "movie",
+"s": "Gene Evans, André Morell",
+"y": 1959
+},
+{
+"id": "nm7440856",
+"l": "Behemoth",
+"q": null,
+"s": "Composer, Behemoth: Messe Noire (2014)",
+"y": null
+},
+{
+"id": "tt7945574",
+"l": "Behemoth",
+"q": "movie",
+"s": "Raul Delarosa, Sarah Batsheva Graham",
+"y": 2018
 }
 ],
 "q:behemoth una vita da ricomporre": [
@@ -3119,6 +3235,15 @@
 "y": null
 }
 ],
+"q:dermot mulroney": [
+{
+"id": "nm0000551",
+"l": "Dermot Mulroney",
+"q": null,
+"s": "Actor, My Best Friend's Wedding (1997)",
+"y": null
+}
+],
 "q:destin daniel cretton": [
 {
 "id": "nm2308774",
@@ -3334,6 +3459,122 @@
 "y": null
 }
 ],
+"q:dune": [
+{
+"id": "tt1160419",
+"l": "Dune",
+"q": "movie",
+"s": "Timothée Chalamet, Rebecca Ferguson",
+"y": 2021
+},
+{
+"id": "tt31378509",
+"l": "Dune: Part Three",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2026
+},
+{
+"id": "tt15239678",
+"l": "Dune: Part Two",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2024
+},
+{
+"id": "tt0087182",
+"l": "Dune",
+"q": "movie",
+"s": "Kyle MacLachlan, Virginia Madsen",
+"y": 1984
+},
+{
+"id": "tt10466872",
+"l": "Dune: Prophecy",
+"q": "tvSeries",
+"s": "Emily Watson, Olivia Williams",
+"y": 2024
+},
+{
+"id": "in0000297",
+"l": "Dune",
+"q": null,
+"s": "Franchise",
+"y": null
+},
+{
+"id": "tt0142032",
+"l": "Dune",
+"q": "tvMiniSeries",
+"s": "William Hurt, Alec Newman",
+"y": 2000
+},
+{
+"id": "tt0287839",
+"l": "Children of Dune",
+"q": "tvMiniSeries",
+"s": "Alec Newman, Daniela Amavia",
+"y": 2003
+}
+],
+"q:dune part one": [
+{
+"id": "tt1160419",
+"l": "Dune",
+"q": "movie",
+"s": "Timothée Chalamet, Rebecca Ferguson",
+"y": 2021
+},
+{
+"id": "tt5538738",
+"l": "Dune: 10 Part Epic",
+"q": "tvMiniSeries",
+"s": "",
+"y": null
+},
+{
+"id": "tt31378509",
+"l": "Dune: Part Three",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2026
+},
+{
+"id": "tt15239678",
+"l": "Dune: Part Two",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2024
+},
+{
+"id": "tt0112778",
+"l": "A Chinese Odyssey: Part One - Pandora's Box",
+"q": "movie",
+"s": "Stephen Chow, Man-Tat Ng",
+"y": 1995
+},
+{
+"id": "nm18319639",
+"l": "Shane Parton",
+"q": null,
+"s": "Self, The Mob (2026)",
+"y": null
+},
+{
+"id": "tt31518999",
+"l": "The Last Nightmare Part One",
+"q": "movie",
+"s": "Traci Wise, Ashlee Lawhorn",
+"y": 2024
+},
+{
+"id": "tt32361570",
+"l": "Allure Part One",
+"q": "movie",
+"s": "Yung Joc, Blue Kimble",
+"y": 2025
+}
+],
 "q:dune part three": [
 {
 "id": "tt31378509",
@@ -3383,6 +3624,64 @@
 "q": "short",
 "s": "",
 "y": 2016
+}
+],
+"q:dune part two": [
+{
+"id": "tt15239678",
+"l": "Dune: Part Two",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2024
+},
+{
+"id": "tt31378509",
+"l": "Dune: Part Three",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2026
+},
+{
+"id": "tt36164079",
+"l": "L'Onore Part Two: The Betrayal",
+"q": "short",
+"s": "Carmine Ciro, Joseph Pepe",
+"y": null
+},
+{
+"id": "tt26922200",
+"l": "The Game Part Two",
+"q": "movie",
+"s": "Osiphy Chen, Elise Denayer",
+"y": 2023
+},
+{
+"id": "tt28656539",
+"l": "Ernu yingxiong di er ji",
+"q": "movie",
+"s": "Xuepeng Fan, Yi-Min Wen",
+"y": 1927
+},
+{
+"id": "tt33398267",
+"l": "Do You Want to See Part Two?",
+"q": "movie",
+"s": "Christian Von Borries",
+"y": 2024
+},
+{
+"id": "tt39297253",
+"l": "Gone part two",
+"q": "short",
+"s": "Josiah Hall, Ever Mayer",
+"y": null
+},
+{
+"id": "tt15130044",
+"l": "Galapagos Part Two A Fragile Paradise",
+"q": "short",
+"s": "Ericka Carrera, Antoine Jannsens",
+"y": 2021
 }
 ],
 "q:ebenezer": [
@@ -6954,6 +7253,122 @@
 "y": null
 }
 ],
+"q:javier bardem": [
+{
+"id": "nm0000849",
+"l": "Javier Bardem",
+"q": null,
+"s": "Actor, Skyfall (2012)",
+"y": null
+},
+{
+"id": "tt31647570",
+"l": "Javier Bardem, l'acteur aux mille visages",
+"q": "tvMovie",
+"s": "Javier Bardem, Anne Cardona",
+"y": 2020
+},
+{
+"id": "nm12246419",
+"l": "Javier Barboza",
+"q": null,
+"s": "Producer, Onslaught (2026)",
+"y": null
+},
+{
+"id": "nm18057296",
+"l": "Javier Bardají",
+"q": null,
+"s": "Special Effects, Perfect Liars (2026)",
+"y": null
+},
+{
+"id": "nm1996051",
+"l": "Javier Barbera",
+"q": null,
+"s": "Director, Shadows (2011)",
+"y": null
+},
+{
+"id": "tt6838702",
+"l": "Rolling to You",
+"q": "movie",
+"s": "Franck Dubosc, Alexandra Lamy",
+"y": 2018
+},
+{
+"id": "nm0053560",
+"l": "Pierre-Olivier Bardet",
+"q": null,
+"s": "Producer, Pacifiction (2022)",
+"y": null
+},
+{
+"id": "nm4774323",
+"l": "Javier Barbero",
+"q": null,
+"s": "Camera and Electrical Department, Sirat (2025)",
+"y": null
+}
+],
+"q:jefferson white": [
+{
+"id": "nm6366417",
+"l": "Jefferson White",
+"q": null,
+"s": "Actor, Yellowstone (2018-2024)",
+"y": null
+},
+{
+"id": "tt9392984",
+"l": "Jefferson Airplane: White Rabbit",
+"q": "musicVideo",
+"s": "Carolyn Brandt, Jefferson Airplane",
+"y": 1967
+},
+{
+"id": "tt41451259",
+"l": "Jefferson Airplane: White Rabbit (Platoon version)",
+"q": "musicVideo",
+"s": "Marty Balin, Tom Berenger",
+"y": 1987
+},
+{
+"id": "nm6840248",
+"l": "Daniel Jefferson White",
+"q": null,
+"s": "Actor, Faux Noir (2009)",
+"y": null
+},
+{
+"id": "nm6631780",
+"l": "Whitney J.",
+"q": null,
+"s": "Actress, The Call Girl",
+"y": null
+},
+{
+"id": "nm2011159",
+"l": "Alex Wheeler",
+"q": null,
+"s": "Art Department, Bloodshot (2020)",
+"y": null
+},
+{
+"id": "tt47818100",
+"l": "Life and Adventures of Jonathan Jefferson Whitlaw",
+"q": "podcastSeries",
+"s": "",
+"y": 2026
+},
+{
+"id": "nm17517446",
+"l": "Whitney Jefferson",
+"q": null,
+"s": "Actress, Mother of the bride",
+"y": null
+}
+],
 "q:jesse plemons": [
 {
 "id": "nm0687146",
@@ -7360,6 +7775,64 @@
 "y": null
 }
 ],
+"q:john travolta": [
+{
+"id": "nm0000237",
+"l": "John Travolta",
+"q": null,
+"s": "Actor, Pulp Fiction (1994)",
+"y": null
+},
+{
+"id": "tt11852776",
+"l": "John Travolta & Olivia Newton-John: I Think You Might Like It",
+"q": "musicVideo",
+"s": "Olivia Newton-John, John Travolta",
+"y": 2012
+},
+{
+"id": "tt6816190",
+"l": "Olivia Newton-John & John Travolta: Take a Chance",
+"q": "musicVideo",
+"s": "Olivia Newton-John, John Travolta",
+"y": 1983
+},
+{
+"id": "tt0407905",
+"l": "John Travolta: The Inside Story",
+"q": "tvMovie",
+"s": "John Travolta, Nancy Allen",
+"y": 2004
+},
+{
+"id": "tt11850522",
+"l": "John Travolta & Olivia Newton-John: Summer Nights",
+"q": "musicVideo",
+"s": "John Travolta, Olivia Newton-John",
+"y": 1978
+},
+{
+"id": "tt39167543",
+"l": "Blow up: John Travolta",
+"q": "musicVideo",
+"s": "",
+"y": 2007
+},
+{
+"id": "tt2279045",
+"l": "John Travolta Remembers James Cagney",
+"q": "video",
+"s": "A.C. Lyles, John Travolta",
+"y": 2003
+},
+{
+"id": "tt11850492",
+"l": "John Travolta & Olivia Newton-John: You're the One That I Want",
+"q": "musicVideo",
+"s": "John Travolta, Olivia Newton-John",
+"y": 1978
+}
+],
 "q:johnny depp": [
 {
 "id": "nm0000136",
@@ -7531,6 +8004,64 @@
 "l": "Jeff Zausch",
 "q": null,
 "s": "Self, Naked and Afraid: Last One Standing (2023-2024)",
+"y": null
+}
+],
+"q:josh brolin": [
+{
+"id": "nm0000982",
+"l": "Josh Brolin",
+"q": null,
+"s": "Actor, Avengers: Endgame (2019)",
+"y": null
+},
+{
+"id": "tt12205436",
+"l": "Searching for Josh Brolin in the Apocalypse",
+"q": "tvSeries",
+"s": "Julie Phillips, Jacob Seidman",
+"y": 2020
+},
+{
+"id": "tt5432816",
+"l": "No Country for Old Men: Josh Brolin's Unauthorized Behind the Scenes",
+"q": "video",
+"s": "Javier Bardem, Josh Brolin",
+"y": 2008
+},
+{
+"id": "tt8656736",
+"l": "True Crime with Dr. Phil",
+"q": "tvSeries",
+"s": "Josh Brolin, Phil McGraw",
+"y": 2024
+},
+{
+"id": "nm1906042",
+"l": "Colin Jost",
+"q": null,
+"s": "Writer, Saturday Night Live (2005-2026)",
+"y": null
+},
+{
+"id": "nm3182728",
+"l": "Joshua Bolin",
+"q": null,
+"s": "Visual Effects, The Hunger Games: Mockingjay - Part 1 (2014)",
+"y": null
+},
+{
+"id": "nm0894774",
+"l": "Leopoldo Verona",
+"q": null,
+"s": "Actor, The Jewish Gauchos (1975)",
+"y": null
+},
+{
+"id": "nm6753439",
+"l": "Joshua Brown",
+"q": null,
+"s": "Additional Crew, Still Green (2007)",
 "y": null
 }
 ],
@@ -9150,6 +9681,64 @@
 }
 ],
 "q:mandi fradis friuli 1976": [],
+"q:mandy patinkin": [
+{
+"id": "nm0001597",
+"l": "Mandy Patinkin",
+"q": null,
+"s": "Actor, The Princess Bride (1987)",
+"y": null
+},
+{
+"id": "nm16486027",
+"l": "Mandy Patinkin",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "tt0430675",
+"l": "This Is Odyssey with Mandy Patinkin",
+"q": "tvMovie",
+"s": "Mandy Patinkin",
+"y": 1999
+},
+{
+"id": "tt0383969",
+"l": "Celebrity Train Layouts 3: Mandy Patinkin",
+"q": "video",
+"s": "Stew McDonnell, Mandy Patinkin",
+"y": 2003
+},
+{
+"id": "tt0490076",
+"l": "All the Boys Love Mandy Lane",
+"q": "movie",
+"s": "Amber Heard, Anson Mount",
+"y": 2006
+},
+{
+"id": "nm4389683",
+"l": "Andrew Pankin",
+"q": null,
+"s": "Producer, Expedition Bigfoot (2022-2025)",
+"y": null
+},
+{
+"id": "nm1474647",
+"l": "Isaac Patinkin",
+"q": null,
+"s": "Actor, Daniel (1983)",
+"y": null
+},
+{
+"id": "nm1937301",
+"l": "Gideon Grody-Patinkin",
+"q": null,
+"s": "Writer, Seasoned (2025)",
+"y": null
+}
+],
 "q:manuel zarpellon": [
 {
 "id": "nm4687889",
@@ -11013,6 +11602,64 @@
 "y": 2020
 }
 ],
+"q:november 1963": [
+{
+"id": "tt9219630",
+"l": "November 1963",
+"q": "movie",
+"s": "John Travolta, Dermot Mulroney",
+"y": 2026
+},
+{
+"id": "tt38274614",
+"l": "November 1963: The Sequel",
+"q": "movie",
+"s": "",
+"y": null
+},
+{
+"id": "tt6320702",
+"l": "November 22, 1963: In Search of an Answer",
+"q": "short",
+"s": "Will Geer, Lyndon B. Johnson",
+"y": 1973
+},
+{
+"id": "tt1849019",
+"l": "November 22, 1963",
+"q": "short",
+"s": "",
+"y": 2011
+},
+{
+"id": "tt0299733",
+"l": "Dallas",
+"q": "tvMovie",
+"s": "Gella Allaert, Eddy Asselbergs",
+"y": 1967
+},
+{
+"id": "tt0261874",
+"l": "Omleiding november",
+"q": "short",
+"s": "Werner Edebau",
+"y": 1963
+},
+{
+"id": "tt8194716",
+"l": "November 13: Attack on Paris",
+"q": "tvMiniSeries",
+"s": "François Hollande, Bley Bilal Mokono",
+"y": 2018
+},
+{
+"id": "tt8739412",
+"l": "November 1st",
+"q": "short",
+"s": "Lindsay Duncan, Sophia Myles",
+"y": 2019
+}
+],
 "q:oliver reed": [
 {
 "id": "nm0001657",
@@ -12648,6 +13295,64 @@
 "y": null
 }
 ],
+"q:robert carlyle": [
+{
+"id": "nm0001015",
+"l": "Robert Carlyle",
+"q": null,
+"s": "Actor, The Full Monty (1997)",
+"y": null
+},
+{
+"id": "nm0656745",
+"l": "Robert Paige",
+"q": null,
+"s": "Actor, Son of Dracula (1943)",
+"y": null
+},
+{
+"id": "tt1882127",
+"l": "Robert Carlyle",
+"q": "video",
+"s": "Robert Carlyle",
+"y": 2010
+},
+{
+"id": "nm1070752",
+"l": "Robert Carlyle",
+"q": null,
+"s": "Actor, The Rats of Tobruk (1944)",
+"y": null
+},
+{
+"id": "nm0138289",
+"l": "Richard Carlyle",
+"q": null,
+"s": "Actor, Harper (1966)",
+"y": null
+},
+{
+"id": "nm0138291",
+"l": "Robert J. Carlyle",
+"q": null,
+"s": "Art Department, Alita: Battle Angel (2019)",
+"y": null
+},
+{
+"id": "nm4579636",
+"l": "Robert Carlyle",
+"q": null,
+"s": "Producer, Long Weekend (2008)",
+"y": null
+},
+{
+"id": "tt1882119",
+"l": "No Day at the Beach with Robert Carlyle",
+"q": "video",
+"s": "Robert Carlyle",
+"y": 2010
+}
+],
 "q:robert de niro": [
 {
 "id": "nm0000134",
@@ -12704,6 +13409,64 @@
 "q": "video",
 "s": "Leonard Horowitz, Sherri Kane",
 "y": 2016
+}
+],
+"q:roland joffe": [
+{
+"id": "nm0423646",
+"l": "Roland Joffé",
+"q": null,
+"s": "Director, The Mission (1986)",
+"y": null
+},
+{
+"id": "tt43646182",
+"l": "The Mission: audio commentary with Roland Joffé",
+"q": "video",
+"s": "Roland Joffé",
+"y": 2003
+},
+{
+"id": "tt37899809",
+"l": "Carol & Joy",
+"q": "short",
+"s": "Carol Kane, Joy Kane",
+"y": 2025
+},
+{
+"id": "nm0191745",
+"l": "Roland Culver",
+"q": null,
+"s": "Actor, Thunderball (1965)",
+"y": null
+},
+{
+"id": "tt19800126",
+"l": "Carol & Johnny",
+"q": "movie",
+"s": "Johnny Madison Williams, Carol Hawkins-Williams",
+"y": 2022
+},
+{
+"id": "nm0420226",
+"l": "Roland S. Jefferson",
+"q": null,
+"s": "Writer, Perfume (1991)",
+"y": null
+},
+{
+"id": "nm0415486",
+"l": "Ron P. Jaffe",
+"q": null,
+"s": "Camera and Electrical Department, The Muppets (2011)",
+"y": null
+},
+{
+"id": "nm0426327",
+"l": "Thomas Roland Johnson",
+"q": null,
+"s": "Visual Effects, The Fifth Element (1997)",
+"y": null
 }
 ],
 "q:roman griffin davis": [
@@ -13677,6 +14440,64 @@
 "q": "movie",
 "s": "Justin Fletcher, John Sparkes",
 "y": 2026
+}
+],
+"q:shrek": [
+{
+"id": "tt0126029",
+"l": "Shrek",
+"q": "movie",
+"s": "Mike Myers, Eddie Murphy",
+"y": 2001
+},
+{
+"id": "tt6113186",
+"l": "Shrek 5",
+"q": "movie",
+"s": "Mike Myers, Cameron Diaz",
+"y": 2027
+},
+{
+"id": "tt0298148",
+"l": "Shrek 2",
+"q": "movie",
+"s": "Mike Myers, Eddie Murphy",
+"y": 2004
+},
+{
+"id": "in0000268",
+"l": "Shrek",
+"q": null,
+"s": "Franchise",
+"y": null
+},
+{
+"id": "tt0413267",
+"l": "Shrek the Third",
+"q": "movie",
+"s": "Mike Myers, Cameron Diaz",
+"y": 2007
+},
+{
+"id": "tt0892791",
+"l": "Shrek Forever After",
+"q": "movie",
+"s": "Mike Myers, Cameron Diaz",
+"y": 2010
+},
+{
+"id": "tt0897387",
+"l": "Shrek the Halls",
+"q": "tvShort",
+"s": "Mike Myers, Eddie Murphy",
+"y": 2007
+},
+{
+"id": "tt0360985",
+"l": "Shrek: The Ghost of Lord Farquaad",
+"q": "video",
+"s": "Mike Myers, Eddie Murphy",
+"y": 2003
 }
 ],
 "q:shrek 25mo anniversario": [],
@@ -14896,6 +15717,29 @@
 "y": null
 }
 ],
+"q:thomas fiscella": [
+{
+"id": "nm0278768",
+"l": "Thomas Fiscella",
+"q": null,
+"s": "Actor, The Mysterious Benedict Society (2022)",
+"y": null
+},
+{
+"id": "nm17238760",
+"l": "Thomas Fiscella",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "nm4565000",
+"l": "Thomas R. Fiorella",
+"q": null,
+"s": "Transportation Department, All Good Things (2010)",
+"y": null
+}
+],
 "q:thorbjrn harr": [
 {
 "id": "nm0364028",
@@ -16007,6 +16851,64 @@
 "q": null,
 "s": "Production Department, I, Robot (2004)",
 "y": null
+}
+],
+"q:violent night 2": [
+{
+"id": "tt32432428",
+"l": "Violent Night 2",
+"q": "movie",
+"s": "Kristen Bell, David Harbour",
+"y": 2026
+},
+{
+"id": "tt12003946",
+"l": "Violent Night",
+"q": "movie",
+"s": "David Harbour, John Leguizamo",
+"y": 2022
+},
+{
+"id": "tt0093974",
+"l": "Silent Night, Deadly Night Part 2",
+"q": "movie",
+"s": "Eric Freeman, James Newman",
+"y": 1987
+},
+{
+"id": "tt4332746",
+"l": "Silent Night, Bloody Night 2: Revival",
+"q": "movie",
+"s": "Julia Farrell, Luc Bernier",
+"y": 2015
+},
+{
+"id": "tt48409367",
+"l": "Violent Night: A Look Inside",
+"q": "video",
+"s": "David Harbour, John Leguizamo",
+"y": 2022
+},
+{
+"id": "tt2027269",
+"l": "Violent Night: The Movie",
+"q": "video",
+"s": "J. Wesley Bassard, Erin Bibelheimer",
+"y": 2011
+},
+{
+"id": "tt9173160",
+"l": "Slay Bells Ring Again: The Story of Silent Night, Deadly Night 2",
+"q": "movie",
+"s": "R. Christopher Biggs, Eric Freeman",
+"y": 2018
+},
+{
+"id": "tt0057434",
+"l": "Violent Midnight",
+"q": "movie",
+"s": "Lee Philips, Shepperd Strudwick",
+"y": 1963
 }
 ],
 "q:virginie efira": [
