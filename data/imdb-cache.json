@@ -2056,6 +2056,64 @@
 "y": null
 }
 ],
+"q:burt young": [
+{
+"id": "nm0949350",
+"l": "Burt Young",
+"q": null,
+"s": "Actor, Rocky (1976)",
+"y": null
+},
+{
+"id": "tt31596080",
+"l": "Burt Young: An Emotional Library",
+"q": "short",
+"s": "Burt Young",
+"y": 2016
+},
+{
+"id": "nm0061792",
+"l": "Godfrey Ho",
+"q": null,
+"s": "Director, The Ninja Squad (1986)",
+"y": null
+},
+{
+"id": "nm0949300",
+"l": "Bert Young",
+"q": null,
+"s": "Actor, Six Gun Justice (1935)",
+"y": null
+},
+{
+"id": "nm0001870",
+"l": "Robert Young",
+"q": null,
+"s": "Actor, Crossfire (1947)",
+"y": null
+},
+{
+"id": "tt7017384",
+"l": "Young MC: Bust a Move",
+"q": "musicVideo",
+"s": "Marvin Young, Crystal Michelle Blake",
+"y": 1989
+},
+{
+"id": "nm1397133",
+"l": "Robert Young",
+"q": null,
+"s": "Stunts, Mortal Engines (2018)",
+"y": null
+},
+{
+"id": "nm1670962",
+"l": "Rupert Young",
+"q": null,
+"s": "Actor, Doc Martin (2004)",
+"y": null
+}
+],
 "q:c weathers": [
 {
 "id": "nm0000093",
@@ -2344,6 +2402,64 @@
 "q": null,
 "s": "Actor, Jack $hack",
 "y": null
+}
+],
+"q:carl weathers": [
+{
+"id": "nm0001835",
+"l": "Carl Weathers",
+"q": null,
+"s": "Actor, Rocky (1976)",
+"y": null
+},
+{
+"id": "tt27588567",
+"l": "The Amazing Carl Weathers: 3 Days Out",
+"q": "movie",
+"s": "Elias Elsner, Reilly Gaunt",
+"y": 2022
+},
+{
+"id": "tt27577309",
+"l": "The Amazing Carl Weathers",
+"q": "short",
+"s": "Braxton Dilley, Blaine Maxwell",
+"y": 2021
+},
+{
+"id": "tt27580738",
+"l": "The Amazing Carl Weathers 2 El Carlmino",
+"q": "short",
+"s": "Elias Elsner, John Kirtland",
+"y": 2021
+},
+{
+"id": "nm5549697",
+"l": "Carl Weathers",
+"q": null,
+"s": "Camera and Electrical Department, Ten-Buck Baton (2013)",
+"y": null
+},
+{
+"id": "nm2019548",
+"l": "Carli Mather",
+"q": null,
+"s": "Makeup Department, Love of Your Life (2026)",
+"y": null
+},
+{
+"id": "tt28775754",
+"l": "My Personal Weatherman",
+"q": "tvSeries",
+"s": "Kohei Higuchi, Atsuki Mashiko",
+"y": 2023
+},
+{
+"id": "tt0288628",
+"l": "Moishchiki avtomobilei",
+"q": "movie",
+"s": "Vladimir Basovskiy, Kateryna Purtseladze",
+"y": 2001
 }
 ],
 "q:carlo zoratti": [
@@ -7892,6 +8008,29 @@
 "q": null,
 "s": "Camera and Electrical Department, I Am Number Four (2011)",
 "y": null
+}
+],
+"q:john g avildsen": [
+{
+"id": "nm0000814",
+"l": "John G. Avildsen",
+"q": null,
+"s": "Director, Rocky (1976)",
+"y": null
+},
+{
+"id": "tt3180122",
+"l": "John G. Avildsen: King of the Underdogs",
+"q": "movie",
+"s": "Sylvester Stallone, Matthew McConaughey",
+"y": 2017
+},
+{
+"id": "tt21372860",
+"l": "Ammo for Shooting Clouds: John G. Avildsen Before Rocky",
+"q": "short",
+"s": "Daniel Kremer, John G. Avildsen",
+"y": 2022
 }
 ],
 "q:john hamburg": [
@@ -15797,6 +15936,64 @@
 "y": null
 }
 ],
+"q:sylvester stallone": [
+{
+"id": "nm0000230",
+"l": "Sylvester Stallone",
+"q": null,
+"s": "Actor, Rocky (1976)",
+"y": null
+},
+{
+"id": "tt47723346",
+"l": "The Steps: A Memoir",
+"q": "movie",
+"s": "Sylvester Stallone",
+"y": 2026
+},
+{
+"id": "tt15840228",
+"l": "The Making of 'Rocky vs. Drago'",
+"q": "movie",
+"s": "Sylvester Stallone, John Herzfeld",
+"y": 2021
+},
+{
+"id": "tt22767266",
+"l": "Untitled Sylvester Stallone & Bear Grylls Adventure Series",
+"q": "tvSeries",
+"s": "",
+"y": null
+},
+{
+"id": "tt0065904",
+"l": "The Party at Kitty and Stud's",
+"q": "movie",
+"s": "Sylvester Stallone, Henrietta Holm",
+"y": 1970
+},
+{
+"id": "tt10612274",
+"l": "Sylvester Stallone Movie Reviews",
+"q": "tvSeries",
+"s": "Matt Roehler",
+"y": 2017
+},
+{
+"id": "tt7097992",
+"l": "Interview with Sylvester Stallone",
+"q": "video",
+"s": "Sylvester Stallone, Muhammad Ali",
+"y": 2000
+},
+{
+"id": "nm0006795",
+"l": "Salman Khan",
+"q": null,
+"s": "Actor, Sultan (2016)",
+"y": null
+}
+],
 "q:takashi yamazaki": [
 {
 "id": "nm0945724",
@@ -15853,6 +16050,64 @@
 "q": null,
 "s": "Actor, Inferno Cirus: One: Life Is Carnival (2013)",
 "y": null
+}
+],
+"q:talia shire": [
+{
+"id": "nm0001735",
+"l": "Talia Shire",
+"q": null,
+"s": "Actress, Rocky (1976)",
+"y": null
+},
+{
+"id": "nm11705869",
+"l": "Talia Shire' Burgess",
+"q": null,
+"s": "Music Department, Athena A.I. (2026)",
+"y": null
+},
+{
+"id": "tt15203990",
+"l": "All of Our Sins with Talia Shire",
+"q": "video",
+"s": "",
+"y": 2019
+},
+{
+"id": "tt7591482",
+"l": "Reflections with Talia Shire and Mike Lobell",
+"q": "video",
+"s": "Mike Lobell, Talia Shire",
+"y": 2017
+},
+{
+"id": "tt29031833",
+"l": "Italia Shore",
+"q": "tvSeries",
+"s": "Piermarco Vellitri, Samuele Bragelli",
+"y": 2024
+},
+{
+"id": "nm18918277",
+"l": "Natalia Shilaimon",
+"q": null,
+"s": "Producer, Elsinore (2026)",
+"y": null
+},
+{
+"id": "nm10899654",
+"l": "Natalia Shilaimon",
+"q": null,
+"s": "Costume and Wardrobe Department, Forever My Girl (2018)",
+"y": null
+},
+{
+"id": "tt0046511",
+"l": "Journey to Italy",
+"q": "movie",
+"s": "Ingrid Bergman, George Sanders",
+"y": 1954
 }
 ],
 "q:tami stronach": [
