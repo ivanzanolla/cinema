@@ -4093,6 +4093,64 @@
 "y": 2014
 }
 ],
+"q:dune parte uno": [
+{
+"id": "tt1160419",
+"l": "Dune",
+"q": "movie",
+"s": "Timothée Chalamet, Rebecca Ferguson",
+"y": 2021
+},
+{
+"id": "tt31378509",
+"l": "Dune: Part Three",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2026
+},
+{
+"id": "tt15239678",
+"l": "Dune: Part Two",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2024
+},
+{
+"id": "tt0067885",
+"l": "The Third Part of the Night",
+"q": "movie",
+"s": "Malgorzata Braunek, Leszek Teleszynski",
+"y": 1971
+},
+{
+"id": "tt0072342",
+"l": "Pleasure Party",
+"q": "movie",
+"s": "Danièle Gégauff, Paul Gégauff",
+"y": 1975
+},
+{
+"id": "tt1341241",
+"l": "The Maniac",
+"q": "short",
+"s": "Antonio Grisanti, Febo Mari",
+"y": 1912
+},
+{
+"id": "tt1002458",
+"l": "A Postcard from Victoria",
+"q": "video",
+"s": "",
+"y": 1983
+},
+{
+"id": "tt1603443",
+"l": "Una partita di caccia",
+"q": "short",
+"s": "",
+"y": 1909
+}
+],
 "q:ebenezer": [
 {
 "id": "tt38773219",
@@ -4738,6 +4796,64 @@
 "l": "Enrico Cannio",
 "q": null,
 "s": "Music Department, The ginger and Fred (2006)",
+"y": null
+}
+],
+"q:enrique gato": [
+{
+"id": "nm1955897",
+"l": "Enrique Gato",
+"q": null,
+"s": "Director, Tadeo Jones y el sótano maldito (2007)",
+"y": null
+},
+{
+"id": "nm15169543",
+"l": "Enrique Gato",
+"q": null,
+"s": "Additional Crew, Praetorians (2003)",
+"y": null
+},
+{
+"id": "nm18860847",
+"l": "Cato Enrique Kendall-Muniesa",
+"q": null,
+"s": "Actor, Sense and Sensibility (2026)",
+"y": null
+},
+{
+"id": "nm6110571",
+"l": "Henrique Reginato",
+"q": null,
+"s": "Visual Effects, Ghostbusters: Frozen Empire (2024)",
+"y": null
+},
+{
+"id": "nm3193433",
+"l": "Enrique Gil",
+"q": null,
+"s": "Actor, Dukot (2016)",
+"y": null
+},
+{
+"id": "nm7234235",
+"l": "Enrique Vega",
+"q": null,
+"s": "Makeup Department, The Dark Tower (2017)",
+"y": null
+},
+{
+"id": "nm18998430",
+"l": "Enrique Gomez-Marquez",
+"q": null,
+"s": "Art Department, Coyote vs. Acme (2026)",
+"y": null
+},
+{
+"id": "nm18999340",
+"l": "Enrique García García",
+"q": null,
+"s": null,
 "y": null
 }
 ],
@@ -10087,6 +10203,64 @@
 "y": 1969
 }
 ],
+"q:luis posada": [
+{
+"id": "nm1229738",
+"l": "Luis Posada",
+"q": null,
+"s": "Voice Actor - Dubbing, Howard the Duck (1986)",
+"y": null
+},
+{
+"id": "nm3645422",
+"l": "Luis Posada Mendoza",
+"q": null,
+"s": "Voice Actor - Dubbing, RoboCop (1987)",
+"y": null
+},
+{
+"id": "nm0692599",
+"l": "Luis Xavier Posada",
+"q": null,
+"s": "Actor, El arrecife de los Alacranes (1995)",
+"y": null
+},
+{
+"id": "nm1720455",
+"l": "Luis Alberto Posada",
+"q": null,
+"s": "Composer, Carlitos Medellin (2004)",
+"y": null
+},
+{
+"id": "tt39344125",
+"l": "Yeison Jiménez Feat Luis Alberto Posada: Nos gustan así",
+"q": "musicVideo",
+"s": "Yeison Jiménez, Luis Alberto Posada",
+"y": 2015
+},
+{
+"id": "nm3281452",
+"l": "Luis Posada",
+"q": null,
+"s": "Camera and Electrical Department, Veer (2010)",
+"y": null
+},
+{
+"id": "nm11722986",
+"l": "Luis Fernando Posada",
+"q": null,
+"s": "Actor, Verdad Oculta (2020)",
+"y": null
+},
+{
+"id": "nm2526746",
+"l": "Luis Clemente Faustino Posada Carriles",
+"q": null,
+"s": "Self, 638 Ways to Kill Castro (2006)",
+"y": null
+}
+],
 "q:maccio capatonda": [
 {
 "id": "nm5614790",
@@ -11356,6 +11530,64 @@
 "y": null
 }
 ],
+"q:michelle jenner": [
+{
+"id": "nm1043338",
+"l": "Michelle Jenner",
+"q": null,
+"s": "Actress, Berlin and the Jewels of Paris (2023)",
+"y": null
+},
+{
+"id": "nm1130496",
+"l": "Alysia Reiner",
+"q": null,
+"s": "Actress, Orange Is the New Black (2013-2019)",
+"y": null
+},
+{
+"id": "nm0071938",
+"l": "Michele Bennett",
+"q": null,
+"s": "Producer, Chopper (2000)",
+"y": null
+},
+{
+"id": "nm0431662",
+"l": "Michelle Joyner",
+"q": null,
+"s": "Actress, Cliffhanger (1993)",
+"y": null
+},
+{
+"id": "nm5261299",
+"l": "Dawn M. Bennett",
+"q": null,
+"s": "Actress, Freedom Planet (2014)",
+"y": null
+},
+{
+"id": "nm1601644",
+"l": "Jennifer Lee",
+"q": null,
+"s": "Writer, Frozen (2013)",
+"y": null
+},
+{
+"id": "nm1390614",
+"l": "Jennette McCurdy",
+"q": null,
+"s": "Actress, Hollywood Homicide (2003)",
+"y": null
+},
+{
+"id": "nm0175415",
+"l": "James M. Connor",
+"q": null,
+"s": "Actor, Vice Principals (2016-2017)",
+"y": null
+}
+],
 "q:mike myers": [
 {
 "id": "nm0000196",
@@ -12264,6 +12496,64 @@
 "q": "video",
 "s": "Bono, Richard Branson",
 "y": 2013
+}
+],
+"q:oscar barberan": [
+{
+"id": "nm1504627",
+"l": "Óscar Barberán",
+"q": null,
+"s": "Voice Actor - Dubbing, The Matrix (1999)",
+"y": null
+},
+{
+"id": "nm0329361",
+"l": "Barbara Goodson",
+"q": null,
+"s": "Actress, Mighty Morphin Power Rangers: The Movie (1995)",
+"y": null
+},
+{
+"id": "nm8850201",
+"l": "Oscar Barreras",
+"q": null,
+"s": "Actor, Song to Song (2017)",
+"y": null
+},
+{
+"id": "nm0053364",
+"l": "Chris Barber",
+"q": null,
+"s": "Soundtrack, Empire of Light (2022)",
+"y": null
+},
+{
+"id": "nm14087759",
+"l": "Oscar Barrera",
+"q": null,
+"s": "Visual Effects, The Nostalgist (2014)",
+"y": null
+},
+{
+"id": "nm0053445",
+"l": "Oscar Barber",
+"q": null,
+"s": "Camera and Electrical Department, Caddyshack (1980)",
+"y": null
+},
+{
+"id": "nm12625690",
+"l": "Óscar Barrera",
+"q": null,
+"s": "Self, MasterChef Chile (2014-2017)",
+"y": null
+},
+{
+"id": "nm8720977",
+"l": "Oscar Barranco",
+"q": null,
+"s": "Craft Services, Power (2017-2019)",
+"y": null
 }
 ],
 "q:oscar isaac": [
@@ -15992,6 +16282,15 @@
 "q": null,
 "s": "Actor, Sultan (2016)",
 "y": null
+}
+],
+"q:taddeo lesploratore e la lampada magica": [
+{
+"id": "tt36164852",
+"l": "Tad and the Magic Lamp",
+"q": "movie",
+"s": "Óscar Barberán, Luis Posada",
+"y": 2026
 }
 ],
 "q:takashi yamazaki": [
