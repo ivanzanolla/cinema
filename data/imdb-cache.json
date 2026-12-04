@@ -13821,6 +13821,15 @@
 "y": null
 }
 ],
+"q:puella magi madoka magica the movie il risveglio di walpurgisnacht": [
+{
+"id": "tt14521412",
+"l": "Puella Magi Madoka Magica the Movie -Walpurgisnacht Rising-",
+"q": "movie",
+"s": "Kana Asumi, Emiri Kato",
+"y": 2026
+}
+],
 "q:quinta brunson": [
 {
 "id": "nm6708435",
@@ -19299,6 +19308,64 @@
 "l": "Yuki Yamada",
 "q": null,
 "s": "Camera and Electrical Department, Birdsong (2025)",
+"y": null
+}
+],
+"q:yukihiro miyamoto": [
+{
+"id": "nm3578010",
+"l": "Yukihiro Miyamoto",
+"q": null,
+"s": "Director, Puella Magi Madoka Magica the Movie Part III: The Rebellion Story (2013)",
+"y": null
+},
+{
+"id": "nm3608352",
+"l": "Takahiro Miyamoto",
+"q": null,
+"s": "Actor, Tiger & Bunny the Movie: The Beginning (2012)",
+"y": null
+},
+{
+"id": "nm8082817",
+"l": "Akihiro Miyamoto",
+"q": null,
+"s": "Art Department, Sweet Bean (2015)",
+"y": null
+},
+{
+"id": "nm3095903",
+"l": "Hiromi Yamamoto",
+"q": null,
+"s": "Director, Hello! Sandy Bell (1981)",
+"y": null
+},
+{
+"id": "nm18394339",
+"l": "Yasuhiro Miyamoto",
+"q": null,
+"s": "Actor, Fist of the North Star: Hokuto no Ken (2026)",
+"y": null
+},
+{
+"id": "nm4156643",
+"l": "Yukihiro Miyaji",
+"q": null,
+"s": "Animation Department, Tales from Earthsea (2006)",
+"y": null
+},
+{
+"id": "tt1247203",
+"l": "HAS/YMO: Haruomi Hosono+Yukihiro Takahashi+Ryuichi Sakamoto",
+"q": "video",
+"s": "Haruomi Hosono, Ryūichi Sakamoto",
+"y": 2008
+},
+{
+"id": "nm6930648",
+"l": "Yukihiko Mizomoto",
+"q": null,
+"s": "Actor, Bad Moon Rising (2015)",
 "y": null
 }
 ],
