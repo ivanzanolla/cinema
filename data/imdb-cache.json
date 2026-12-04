@@ -11670,6 +11670,80 @@
 "y": null
 }
 ],
+"q:megumi hayashibara": [
+{
+"id": "nm0370677",
+"l": "Megumi Hayashibara",
+"q": null,
+"s": "Actress, Paprika (2006)",
+"y": null
+},
+{
+"id": "nm8106753",
+"l": "Megumi Hayashida",
+"q": null,
+"s": "Animation Department, Son of Batman (2014)",
+"y": null
+}
+],
+"q:mei hata": [
+{
+"id": "nm9987082",
+"l": "Mei Hata",
+"q": null,
+"s": "Actress, Kamen Rider Zero-One: Real×Time (2020)",
+"y": null
+},
+{
+"id": "nm0357240",
+"l": "Mie Hama",
+"q": null,
+"s": "Actress, You Only Live Twice (1967)",
+"y": null
+},
+{
+"id": "tt1634165",
+"l": "B Gata H Kei: Yamada's First Time",
+"q": "tvMiniSeries",
+"s": "Yukari Tamura, Atsushi Abe",
+"y": 2010
+},
+{
+"id": "nm3390465",
+"l": "Miyavi Matsunoi",
+"q": null,
+"s": "Actress, Venus in Eros (2012)",
+"y": null
+},
+{
+"id": "nm13242311",
+"l": "Hana Mai",
+"q": null,
+"s": "Actress, Falling (2025)",
+"y": null
+},
+{
+"id": "tt1157549",
+"l": "The Happiest Girl in the World",
+"q": "movie",
+"s": "Andreea Bosneag, Violeta Haret-Popa",
+"y": 2009
+},
+{
+"id": "tt10370710",
+"l": "The Worst Person in the World",
+"q": "movie",
+"s": "Renate Reinsve, Anders Danielsen Lie",
+"y": 2021
+},
+{
+"id": "tt1132620",
+"l": "The Girl with the Dragon Tattoo",
+"q": "movie",
+"s": "Michael Nyqvist, Noomi Rapace",
+"y": 2009
+}
+],
 "q:melina akerman": [
 {
 "id": "nm11656825",
@@ -12680,6 +12754,15 @@
 "q": "musicVideo",
 "s": "Miles Davis, Lalah Hathaway",
 "y": 2020
+}
+],
+"q:nobutoshi canna": [
+{
+"id": "nm0370650",
+"l": "Nobutoshi Canna",
+"q": null,
+"s": "Actor, Berserk (1997-1998)",
+"y": null
 }
 ],
 "q:november 1963": [
@@ -14442,6 +14525,64 @@
 "y": null
 }
 ],
+"q:rikiya koyama": [
+{
+"id": "nm0468711",
+"l": "Rikiya Koyama",
+"q": null,
+"s": "Actor, Final Fantasy: The Spirits Within (2001)",
+"y": null
+},
+{
+"id": "nm6186391",
+"l": "Riria Baba",
+"q": null,
+"s": "Actress, Zyuden Sentai Kyoryuger vs. Go-Busters: Dinosaur Great Battle! Farewell, Eternal Friends (2014)",
+"y": null
+},
+{
+"id": "nm11148494",
+"l": "Miyako Yamamoto",
+"q": null,
+"s": "Animation Department, Black Panther: Wakanda Forever (2022)",
+"y": null
+},
+{
+"id": "nm18461779",
+"l": "Mikina Ooyama",
+"q": null,
+"s": "Producer, Demon Slayer: Kimetsu No Yaiba Infinity Castle (2025)",
+"y": null
+},
+{
+"id": "nm0945451",
+"l": "Mataichirô Yamamoto",
+"q": null,
+"s": "Producer, Vampire Hunter D: Bloodlust (2000)",
+"y": null
+},
+{
+"id": "nm0945340",
+"l": "Miyako Yamaguchi",
+"q": null,
+"s": "Actress, Farewell to the Land (1982)",
+"y": null
+},
+{
+"id": "nm2822346",
+"l": "Nozomi Yamamoto",
+"q": null,
+"s": "Actress, Yona of the Dawn (2014-2015)",
+"y": null
+},
+{
+"id": "nm15963836",
+"l": "Toshiya Koyama",
+"q": null,
+"s": "Actor, Unicorn Overlord (2024)",
+"y": null
+}
+],
 "q:rob morgan": [
 {
 "id": "nm0604989",
@@ -15788,6 +15929,64 @@
 "y": 2026
 }
 ],
+"q:shinichiro miki": [
+{
+"id": "nm0586528",
+"l": "Shin'ichiro Miki",
+"q": null,
+"s": "Additional Crew, Grease (1978)",
+"y": null
+},
+{
+"id": "nm1948346",
+"l": "Shunichirō Miki",
+"q": null,
+"s": "Director, The Warped Forest (2011)",
+"y": null
+},
+{
+"id": "nm0586352",
+"l": "Shin'ichirô Mikami",
+"q": null,
+"s": "Actor, An Autumn Afternoon (1962)",
+"y": null
+},
+{
+"id": "nm0590928",
+"l": "Shinichirô Minami",
+"q": null,
+"s": "Animation Department, Venus Wars (1989)",
+"y": null
+},
+{
+"id": "nm2102835",
+"l": "Shin'ichirô Muraoka",
+"q": null,
+"s": "Producer, The Day of Destruction (2020)",
+"y": null
+},
+{
+"id": "nm4421548",
+"l": "Shinichiro Tomie",
+"q": null,
+"s": "Writer, Pokémon Mystery Dungeon: Gates to Infinity (2012)",
+"y": null
+},
+{
+"id": "nm10513530",
+"l": "Hiromoto Shinichi",
+"q": null,
+"s": "Animation Department, Pokémon Colosseum (2003)",
+"y": null
+},
+{
+"id": "nm3065269",
+"l": "Shinichi Miki",
+"q": null,
+"s": "Director, Hikidashi no naka no rabu retâ (2009)",
+"y": null
+}
+],
 "q:shirley henderson": [
 {
 "id": "nm0376602",
@@ -16848,6 +17047,64 @@
 "q": "movie",
 "s": "Óscar Barberán, Luis Posada",
 "y": 2026
+}
+],
+"q:takahiro hasui": [
+{
+"id": "nm9892912",
+"l": "Takahiro Hasui",
+"q": null,
+"s": "Director, Mob Psycho 100 (2019-2022)",
+"y": null
+},
+{
+"id": "nm2923447",
+"l": "Takehiro Hasu",
+"q": null,
+"s": "Actor, The Boy and the Beast (2015)",
+"y": null
+},
+{
+"id": "nm18928257",
+"l": "Takahiro Hasegawa",
+"q": null,
+"s": "Visual Effects, Sakamoto Days (2026)",
+"y": null
+},
+{
+"id": "nm14733366",
+"l": "Takahiro Habuta",
+"q": null,
+"s": "Producer, One Piece Film: Red (2022)",
+"y": null
+},
+{
+"id": "nm3440248",
+"l": "Takahiro Harada",
+"q": null,
+"s": "Second Unit or Assistant Director, Spy x Family (2022-2025)",
+"y": null
+},
+{
+"id": "nm5071371",
+"l": "Takahiro Hamada",
+"q": null,
+"s": "Actor, Blazing Transfer Students (2017)",
+"y": null
+},
+{
+"id": "nm5206401",
+"l": "Takuhiro Hashi",
+"q": null,
+"s": "Animation Department, Free Kick Toward Tomorrow (1992-1993)",
+"y": null
+},
+{
+"id": "nm1458780",
+"l": "Takahiro Hamano",
+"q": null,
+"s": "Producer, Uzumasa Limelight (2014)",
+"y": null
 }
 ],
 "q:takashi yamazaki": [
