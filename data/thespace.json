@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:10+01:00",
+ "generated": "2026-12-05T07:40+01:00",
  "films": [
   {
    "title": "SPIDER-MAN: (BRAND NEW) BRAND NEW DAY",
@@ -29,59 +29,6 @@
    "trailer": null,
    "page": "https://www.thespacecinema.it/film/spider-man-brand-new-brand-new-day",
    "shows": [
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "14:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81296",
-     "room": "EPIC",
-     "tags": [
-      "Dolby Atmos",
-      "EPIC",
-      "HDR by Barco",
-      "Schermo più grande"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "17:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81176",
-     "room": "EPIC",
-     "tags": [
-      "Dolby Atmos",
-      "EPIC",
-      "HDR by Barco",
-      "Schermo più grande"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "18:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81185",
-     "room": "Sala 2",
-     "tags": [
-      "VOS"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "21:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81177",
-     "room": "EPIC",
-     "tags": [
-      "Dolby Atmos",
-      "EPIC",
-      "HDR by Barco",
-      "Schermo più grande"
-     ],
-     "soldOut": false
-    },
     {
      "cinema": "space",
      "date": "2026-12-05",
@@ -141,68 +88,6 @@
      "time": "23:45",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81340",
      "room": "Sala 3",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "14:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81414",
-     "room": "EPIC",
-     "tags": [
-      "Dolby Atmos",
-      "EPIC",
-      "HDR by Barco",
-      "Schermo più grande"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "17:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81415",
-     "room": "EPIC",
-     "tags": [
-      "Dolby Atmos",
-      "EPIC",
-      "HDR by Barco",
-      "Schermo più grande"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "18:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81182",
-     "room": "Sala 2",
-     "tags": [
-      "VOS"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "21:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81416",
-     "room": "EPIC",
-     "tags": [
-      "Dolby Atmos",
-      "EPIC",
-      "HDR by Barco",
-      "Schermo più grande"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "23:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81450",
-     "room": "Sala 12",
      "tags": [],
      "soldOut": false
     },
@@ -269,68 +154,6 @@
       "Schermo più grande"
      ],
      "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "14:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81493",
-     "room": "EPIC",
-     "tags": [
-      "Dolby Atmos",
-      "EPIC",
-      "HDR by Barco",
-      "Schermo più grande"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "17:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81494",
-     "room": "EPIC",
-     "tags": [
-      "Dolby Atmos",
-      "EPIC",
-      "HDR by Barco",
-      "Schermo più grande"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "18:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81195",
-     "room": "Sala 9",
-     "tags": [
-      "VOS"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "21:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81495",
-     "room": "EPIC",
-     "tags": [
-      "Dolby Atmos",
-      "EPIC",
-      "HDR by Barco",
-      "Schermo più grande"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "21:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004036/81499",
-     "room": "Sala 3",
-     "tags": [],
-     "soldOut": false
     }
    ]
   },
@@ -359,42 +182,6 @@
    "trailer": null,
    "page": "https://www.thespacecinema.it/film/la-notte-delle-fragole",
    "shows": [
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "14:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003833/81526",
-     "room": "Sala 4",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "17:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003833/81304",
-     "room": "Sala 4",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "19:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003833/81305",
-     "room": "Sala 4",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "23:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003833/81324",
-     "room": "Sala 9",
-     "tags": [],
-     "soldOut": false
-    },
     {
      "cinema": "space",
      "date": "2026-12-05",
@@ -428,33 +215,6 @@
      "time": "00:45",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003833/81355",
      "room": "Sala 8",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "14:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003833/81441",
-     "room": "Sala 10",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "20:25",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003833/81446",
-     "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-08",
-     "time": "00:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003833/81430",
-     "room": "Sala 5",
      "tags": [],
      "soldOut": false
     },
@@ -496,10 +256,10 @@
     },
     {
      "cinema": "space",
-     "date": "2026-12-09",
-     "time": "15:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003833/81509",
-     "room": "Sala 8",
+     "date": "2026-12-08",
+     "time": "21:50",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003833/81565",
+     "room": "Sala 7",
      "tags": [],
      "soldOut": false
     }
@@ -531,66 +291,6 @@
    "trailer": null,
    "page": "https://www.thespacecinema.it/film/shrek-25mo-anniversario",
    "shows": [
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "14:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81300",
-     "room": "Sala 3",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "16:40",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81301",
-     "room": "Sala 3",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "18:25",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81332",
-     "room": "Sala 12",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "19:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/80635",
-     "room": "Sala 3",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "21:25",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81311",
-     "room": "Sala 6",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
     {
      "cinema": "space",
      "date": "2026-12-05",
@@ -645,54 +345,6 @@
      "time": "21:40",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81350",
      "room": "Sala 6",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "14:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81448",
-     "room": "Sala 12",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "16:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81424",
-     "room": "Sala 4",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "19:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/80632",
-     "room": "Sala 3",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "21:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81426",
-     "room": "Sala 4",
      "tags": [
       "BACK ON THE BIG SCREEN",
       "EXTRA"
@@ -758,66 +410,6 @@
       "EXTRA"
      ],
      "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "14:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81500",
-     "room": "Sala 4",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "16:55",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81515",
-     "room": "Sala 10",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "19:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/80630",
-     "room": "Sala 3",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "20:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81518",
-     "room": "Sala 11",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "21:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003941/81503",
-     "room": "Sala 4",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
     }
    ]
   },
@@ -851,33 +443,6 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "16:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81298",
-     "room": "Sala 2",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "18:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81310",
-     "room": "Sala 6",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "20:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81204",
-     "room": "Sala 12",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-05",
      "time": "16:20",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81336",
@@ -905,28 +470,10 @@
     },
     {
      "cinema": "space",
-     "date": "2026-12-07",
-     "time": "16:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81417",
-     "room": "Sala 2",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "18:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81436",
-     "room": "Sala 8",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "20:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81201",
-     "room": "Sala 12",
+     "date": "2026-12-06",
+     "time": "00:15",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81578",
+     "room": "Sala 7",
      "tags": [],
      "soldOut": false
     },
@@ -953,33 +500,6 @@
      "date": "2026-12-08",
      "time": "20:50",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81200",
-     "room": "Sala 12",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "15:25",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81520",
-     "room": "Sala 12",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "17:55",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81517",
-     "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "20:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003495/81199",
      "room": "Sala 12",
      "tags": [],
      "soldOut": false
@@ -1012,15 +532,6 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "19:35",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003942/81192",
-     "room": "Sala 5",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-05",
      "time": "19:35",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003942/81191",
@@ -1030,27 +541,9 @@
     },
     {
      "cinema": "space",
-     "date": "2026-12-07",
-     "time": "19:35",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003942/81189",
-     "room": "Sala 5",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-08",
      "time": "19:35",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003942/81188",
-     "room": "Sala 5",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "19:35",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003942/81187",
      "room": "Sala 5",
      "tags": [],
      "soldOut": false
@@ -1084,19 +577,10 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "14:35",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003604/81327",
-     "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "16:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003604/81326",
-     "room": "Sala 10",
+     "date": "2026-12-05",
+     "time": "14:25",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003604/81575",
+     "room": "Sala 7",
      "tags": [],
      "soldOut": false
     },
@@ -1124,24 +608,6 @@
      "time": "18:30",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003604/81357",
      "room": "Sala 9",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "14:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003604/81423",
-     "room": "Sala 4",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "16:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003604/81421",
-     "room": "Sala 3",
      "tags": [],
      "soldOut": false
     },
@@ -1175,27 +641,18 @@
     {
      "cinema": "space",
      "date": "2026-12-08",
+     "time": "16:30",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003604/81563",
+     "room": "Sala 7",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-08",
      "time": "17:15",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003604/81487",
      "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "14:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003604/81497",
-     "room": "Sala 3",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "16:35",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003604/81507",
-     "room": "Sala 6",
      "tags": [],
      "soldOut": false
     }
@@ -1230,46 +687,19 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "15:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81309",
-     "room": "Sala 6",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "17:25",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81322",
-     "room": "Sala 9",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "21:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81306",
-     "room": "Sala 4",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "22:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81316",
-     "room": "Sala 7",
+     "date": "2026-12-05",
+     "time": "15:10",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81352",
+     "room": "Sala 8",
      "tags": [],
      "soldOut": false
     },
     {
      "cinema": "space",
      "date": "2026-12-05",
-     "time": "15:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81352",
-     "room": "Sala 8",
+     "time": "17:10",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81576",
+     "room": "Sala 7",
      "tags": [],
      "soldOut": false
     },
@@ -1285,6 +715,15 @@
     {
      "cinema": "space",
      "date": "2026-12-05",
+     "time": "20:45",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81577",
+     "room": "Sala 7",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-05",
      "time": "22:15",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81337",
      "room": "Sala 2",
@@ -1293,28 +732,10 @@
     },
     {
      "cinema": "space",
-     "date": "2026-12-07",
-     "time": "15:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81431",
-     "room": "Sala 6",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "17:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81449",
-     "room": "Sala 12",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "21:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81422",
-     "room": "Sala 3",
+     "date": "2026-12-08",
+     "time": "13:00",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81562",
+     "room": "Sala 7",
      "tags": [],
      "soldOut": false
     },
@@ -1342,15 +763,6 @@
      "time": "21:25",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81459",
      "room": "Sala 3",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "21:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81511",
-     "room": "Sala 8",
      "tags": [],
      "soldOut": false
     }
@@ -1383,33 +795,6 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "17:40",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003596/81318",
-     "room": "Sala 8",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "20:55",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003596/81323",
-     "room": "Sala 9",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "23:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003596/81333",
-     "room": "Sala 12",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-05",
      "time": "14:20",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003596/81345",
@@ -1437,24 +822,6 @@
     },
     {
      "cinema": "space",
-     "date": "2026-12-07",
-     "time": "21:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003596/81433",
-     "room": "Sala 6",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "23:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003596/81427",
-     "room": "Sala 4",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-08",
      "time": "13:20",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003596/81479",
@@ -1477,15 +844,6 @@
      "time": "21:25",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003596/81464",
      "room": "Sala 4",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "22:35",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003596/81505",
-     "room": "Sala 5",
      "tags": [],
      "soldOut": false
     }
@@ -1521,42 +879,6 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "15:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003866/81313",
-     "room": "Sala 7",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "17:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003866/81314",
-     "room": "Sala 7",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "20:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003866/81319",
-     "room": "Sala 8",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "21:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003866/81302",
-     "room": "Sala 3",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-05",
      "time": "14:05",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003866/81347",
@@ -1579,24 +901,6 @@
      "time": "22:50",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003866/81344",
      "room": "Sala 4",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "15:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003866/81435",
-     "room": "Sala 8",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-08",
-     "time": "00:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003866/81440",
-     "room": "Sala 9",
      "tags": [],
      "soldOut": false
     },
@@ -1635,15 +939,6 @@
      "room": "Sala 6",
      "tags": [],
      "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "16:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003866/81512",
-     "room": "Sala 9",
-     "tags": [],
-     "soldOut": false
     }
    ]
   },
@@ -1670,24 +965,6 @@
    "trailer": null,
    "page": "https://www.thespacecinema.it/film/un-altra-notte-violenta-e-silenziosa",
    "shows": [
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "17:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003528/81328",
-     "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "22:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003528/80584",
-     "room": "Sala 10",
-     "tags": [],
-     "soldOut": false
-    },
     {
      "cinema": "space",
      "date": "2026-12-05",
@@ -1717,33 +994,6 @@
     },
     {
      "cinema": "space",
-     "date": "2026-12-07",
-     "time": "17:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003528/81445",
-     "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "22:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003528/80581",
-     "room": "Sala 10",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-08",
-     "time": "00:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003528/81434",
-     "room": "Sala 6",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-08",
      "time": "19:05",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003528/81476",
@@ -1756,24 +1006,6 @@
      "date": "2026-12-08",
      "time": "22:00",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003528/80580",
-     "room": "Sala 10",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "14:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003528/81504",
-     "room": "Sala 5",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "22:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003528/80579",
      "room": "Sala 10",
      "tags": [],
      "soldOut": false
@@ -1810,28 +1042,6 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "14:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003845/81321",
-     "room": "Sala 9",
-     "tags": [
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "17:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003845/80592",
-     "room": "Sala 5",
-     "tags": [
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-05",
      "time": "14:50",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003845/81363",
@@ -1854,42 +1064,9 @@
     },
     {
      "cinema": "space",
-     "date": "2026-12-07",
-     "time": "15:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003845/81439",
-     "room": "Sala 9",
-     "tags": [
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "17:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003845/80589",
-     "room": "Sala 5",
-     "tags": [
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-08",
      "time": "17:00",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003845/80588",
-     "room": "Sala 5",
-     "tags": [
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "17:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003845/80587",
      "room": "Sala 5",
      "tags": [
       "EXTRA"
@@ -1922,42 +1099,6 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "14:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81297",
-     "room": "Sala 2",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "15:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81317",
-     "room": "Sala 8",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "20:35",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81315",
-     "room": "Sala 7",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "23:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81312",
-     "room": "Sala 6",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-05",
      "time": "14:10",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81335",
@@ -1971,42 +1112,6 @@
      "time": "21:25",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81339",
      "room": "Sala 3",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "14:05",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81420",
-     "room": "Sala 3",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "19:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81425",
-     "room": "Sala 4",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "22:35",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81429",
-     "room": "Sala 5",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-08",
-     "time": "00:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81419",
-     "room": "Sala 2",
      "tags": [],
      "soldOut": false
     },
@@ -2034,42 +1139,6 @@
      "time": "22:35",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81467",
      "room": "Sala 5",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "14:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81506",
-     "room": "Sala 6",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "16:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81498",
-     "room": "Sala 3",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "19:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81508",
-     "room": "Sala 6",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "22:55",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003848/81519",
-     "room": "Sala 11",
      "tags": [],
      "soldOut": false
     }
@@ -2100,15 +1169,6 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "22:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004015/81299",
-     "room": "Sala 2",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-05",
      "time": "22:15",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004015/81354",
@@ -2127,36 +1187,9 @@
     },
     {
      "cinema": "space",
-     "date": "2026-12-07",
-     "time": "22:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004015/81418",
-     "room": "Sala 2",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-08",
-     "time": "00:40",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004015/81443",
-     "room": "Sala 10",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-08",
      "time": "22:20",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004015/81481",
-     "room": "Sala 9",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "22:15",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004015/81513",
      "room": "Sala 9",
      "tags": [],
      "soldOut": false
@@ -2190,24 +1223,6 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "14:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003943/81307",
-     "room": "Sala 5",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "22:35",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003943/81330",
-     "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-05",
      "time": "16:20",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003943/81338",
@@ -2235,24 +1250,6 @@
     },
     {
      "cinema": "space",
-     "date": "2026-12-07",
-     "time": "15:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003943/81444",
-     "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "22:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003943/81447",
-     "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-08",
      "time": "14:15",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003943/81466",
@@ -2266,24 +1263,6 @@
      "time": "22:15",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003943/81489",
      "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "15:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003943/81496",
-     "room": "Sala 2",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "19:05",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003943/81502",
-     "room": "Sala 4",
      "tags": [],
      "soldOut": false
     }
@@ -2310,33 +1289,9 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "19:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003914/80883",
-     "room": "Sala 10",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-05",
      "time": "19:20",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003914/80882",
-     "room": "Sala 10",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "19:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003914/80880",
      "room": "Sala 10",
      "tags": [
       "BACK ON THE BIG SCREEN",
@@ -2361,18 +1316,6 @@
      "date": "2026-12-08",
      "time": "19:20",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003914/80879",
-     "room": "Sala 10",
-     "tags": [
-      "BACK ON THE BIG SCREEN",
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "19:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003914/80878",
      "room": "Sala 10",
      "tags": [
       "BACK ON THE BIG SCREEN",
@@ -2408,15 +1351,6 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "22:35",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003958/81308",
-     "room": "Sala 5",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-05",
      "time": "22:35",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003958/81346",
@@ -2426,27 +1360,9 @@
     },
     {
      "cinema": "space",
-     "date": "2026-12-07",
-     "time": "21:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003958/81437",
-     "room": "Sala 8",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-08",
      "time": "21:45",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003958/81477",
-     "room": "Sala 8",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "18:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003958/81510",
      "room": "Sala 8",
      "tags": [],
      "soldOut": false
@@ -2478,73 +1394,10 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-04",
-     "time": "15:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003580/81331",
-     "room": "Sala 12",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "19:55",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003580/81329",
-     "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-04",
-     "time": "23:05",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003580/81320",
-     "room": "Sala 8",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-05",
      "time": "20:00",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003580/81343",
      "room": "Sala 4",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "14:25",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003580/81428",
-     "room": "Sala 5",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "16:40",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003580/81442",
-     "room": "Sala 10",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-07",
-     "time": "18:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003580/81432",
-     "room": "Sala 6",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-08",
-     "time": "00:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003580/81438",
-     "room": "Sala 8",
      "tags": [],
      "soldOut": false
     },
@@ -2577,19 +1430,10 @@
     },
     {
      "cinema": "space",
-     "date": "2026-12-09",
-     "time": "14:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003580/81514",
-     "room": "Sala 10",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "16:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003580/81501",
-     "room": "Sala 4",
+     "date": "2026-12-08",
+     "time": "19:10",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003580/81564",
+     "room": "Sala 7",
      "tags": [],
      "soldOut": false
     }
@@ -2621,31 +1465,9 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-07",
-     "time": "21:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004021/81198",
-     "room": "Sala 9",
-     "tags": [
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-08",
      "time": "21:10",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004021/81181",
-     "room": "Sala 2",
-     "tags": [
-      "EXTRA"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "21:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00004021/81179",
      "room": "Sala 2",
      "tags": [
       "EXTRA"
@@ -2681,15 +1503,6 @@
    "shows": [
     {
      "cinema": "space",
-     "date": "2026-12-07",
-     "time": "18:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003966/81197",
-     "room": "Sala 9",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
      "date": "2026-12-08",
      "time": "11:30",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003966/81465",
@@ -2702,15 +1515,6 @@
      "date": "2026-12-08",
      "time": "18:30",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003966/81180",
-     "room": "Sala 2",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "18:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003966/81178",
      "room": "Sala 2",
      "tags": [],
      "soldOut": false
@@ -2750,88 +1554,6 @@
      "time": "11:20",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003165/81456",
      "room": "Sala 3",
-     "tags": [],
-     "soldOut": false
-    }
-   ]
-  },
-  {
-   "title": "DUNE (RE-RELEASE)",
-   "originalTitle": null,
-   "director": [
-    "Denis Villeneuve"
-   ],
-   "cast": [
-    "Timothée Chalamet",
-    "Oscar Isaac",
-    "Josh Brolin",
-    "Zendaya",
-    "Jason Momoa",
-    "Javier Bardem"
-   ],
-   "runtime": 165,
-   "genres": [
-    "Fantasy"
-   ],
-   "poster": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/11/dune-parte-1/locandina_dunererelease.jpg?rev=f4daba4a79d3465eb155aae6df6a554d",
-   "plot": "Con uno straordinario cast stellare guidato da Timothée Chalamet, Rebecca Ferguson, Oscar Isaac, Josh Brolin, Zendaya, Jason Momoa e Javier Bardem, arriva al cinema Dune. Diretto dal visionario regista Denis Villeneuve, il film è l'epico adattamento cinematografico dell’omonimo e celebre best seller di Frank Herbert. Questa avventura ricca di emozioni narra la storia di Paul Atreides, un giovane brillante e talentuoso, nato con un grande destino che va ben oltre la sua comprensione. Paul dovrà intraprendere un viaggio verso il pianeta più pericoloso dell’universo per assicurare un futuro alla sua famiglia e alla sua gente. Nel frattempo, forze oscure si fronteggiano in un conflitto spietato per garantirsi il controllo esclusivo della risorsa più preziosa del pianeta, una materia prima capace di sbloccare il vero potenziale dell’umanità. ",
-   "year": null,
-   "release": "2026-12-09",
-   "rating": "TBC",
-   "trailer": null,
-   "page": "https://www.thespacecinema.it/film/dune-re-release",
-   "shows": [
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "21:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003973/80860",
-     "room": "Sala 6",
-     "tags": [],
-     "soldOut": false
-    }
-   ]
-  },
-  {
-   "title": "I SWEAR - È PIÙ FORTE DI ME",
-   "originalTitle": null,
-   "director": [
-    "Kirk Jones"
-   ],
-   "cast": [
-    "Robert Aramayo",
-    "Peter Mullan",
-    "Maxine Peake",
-    "Shirley Henderson",
-    "Scott Ellis Watson"
-   ],
-   "runtime": 120,
-   "genres": [
-    "Dramma"
-   ],
-   "poster": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/12/i-swear/locandina_iswear.jpg?rev=863ddbfa29e743fba37d87c734c4eaa8",
-   "plot": "Diretto da Kirk Jones e vincitore di ben 3 BAFTA Awards, arriva al cinema I Swear - È più forte di me, con Robert Aramayo, Maxine Peake, Shirley Henderson e Peter Mullan. Basato sull’incredibile storia vera dell’attivista John Davidson e tratto dal suo libro autobiografico, il film è un racconto sincero, divertente e intenso. La pellicola ripercorre il viaggio di John, da adolescente incompreso nella Gran Bretagna degli anni Ottanta fino a diventare un fondamentale portavoce per la conoscenza e l’accettazione della sindrome di Tourette. ",
-   "year": null,
-   "release": "2026-12-09",
-   "rating": "10",
-   "trailer": null,
-   "page": "https://www.thespacecinema.it/film/i-swear-e-piu-forte-di-me",
-   "shows": [
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "15:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003971/81516",
-     "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-09",
-     "time": "18:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003971/81521",
-     "room": "Sala 12",
      "tags": [],
      "soldOut": false
     }
