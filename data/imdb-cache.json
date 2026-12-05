@@ -10561,6 +10561,7 @@
 "y": null
 }
 ],
+"q:lultimo tiziano": [],
 "q:maccio capatonda": [
 {
 "id": "nm5614790",
@@ -18498,6 +18499,64 @@
 "q": null,
 "s": "Actor, Beauty and the Beast (1991)",
 "y": null
+}
+],
+"q:v parisi": [
+{
+"id": "tt37267166",
+"l": "The Hunchback, Soul of Paris",
+"q": "movie",
+"s": "Vincent Cassel, Karim Leklou",
+"y": 2026
+},
+{
+"id": "nm13567669",
+"l": "Christopher V. Parisi",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "tt0087884",
+"l": "Paris, Texas",
+"q": "movie",
+"s": "Harry Dean Stanton, Nastassja Kinski",
+"y": 1984
+},
+{
+"id": "nm7240101",
+"l": "Eddy V. Parisi",
+"q": null,
+"s": "Actor, Next Exit (2017)",
+"y": null
+},
+{
+"id": "nm7242957",
+"l": "Eddy V. Parisi",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "tt8962124",
+"l": "Emily in Paris",
+"q": "tvSeries",
+"s": "Lily Collins, Ashley Park",
+"y": 2020
+},
+{
+"id": "nm9254419",
+"l": "Harish Kumar",
+"q": null,
+"s": "Visual Effects, Kate (2021)",
+"y": null
+},
+{
+"id": "tt1605783",
+"l": "Midnight in Paris",
+"q": "movie",
+"s": "Owen Wilson, Rachel McAdams",
+"y": 2011
 }
 ],
 "q:valentino picone": [
