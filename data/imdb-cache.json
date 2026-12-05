@@ -154,6 +154,22 @@
 "y": null
 }
 ],
+"q:akiyuki simbo": [
+{
+"id": "nm0793840",
+"l": "Akiyuki Shinbō",
+"q": null,
+"s": "Director, Puella Magi Madoka Magica (2011)",
+"y": null
+},
+{
+"id": "nm5289296",
+"l": "Takayuki Jimbo",
+"q": null,
+"s": "Cinematographer, Flashback Memories 3D (2012)",
+"y": null
+}
+],
 "q:alan oppenheimer": [
 {
 "id": "nm0649178",
@@ -4973,6 +4989,15 @@
 "y": null
 }
 ],
+"q:emiri katou": [
+{
+"id": "nm2235310",
+"l": "Emiri Kato",
+"q": null,
+"s": "Actress, Tales from Earthsea (2006)",
+"y": null
+}
+],
 "q:enrico camanni": [
 {
 "id": "nm10686294",
@@ -5267,6 +5292,64 @@
 "q": "tvSeries",
 "s": "Sophie-Thérèse Stone-Richards, Kenneth Martin",
 "y": 2023
+}
+],
+"q:exit 8": [
+{
+"id": "tt35222590",
+"l": "Exit 8",
+"q": "movie",
+"s": "Kazunari Ninomiya, Yamato Kochi",
+"y": 2025
+},
+{
+"id": "tt5889974",
+"l": "Exit 8",
+"q": "short",
+"s": "Travis Bailey, Samantha Elkins",
+"y": 2016
+},
+{
+"id": "tt30387627",
+"l": "The Exit 8",
+"q": "videoGame",
+"s": "Adventure, Horror, Mystery",
+"y": 2023
+},
+{
+"id": "tt0391989",
+"l": "Exit 8A",
+"q": "short",
+"s": "Desmond Devenish, Iris Bahr",
+"y": 2004
+},
+{
+"id": "nm10960155",
+"l": "Exit 81",
+"q": null,
+"s": "Composer, Choices (2017)",
+"y": null
+},
+{
+"id": "tt3468940",
+"l": "Afslag 89",
+"q": "short",
+"s": "Pepijn van Hulst, Eric Velu",
+"y": 2014
+},
+{
+"id": "tt0399151",
+"l": "Hollywood Next 8 Exits",
+"q": "video",
+"s": "Mogens Eckert, Sven-Ole Thorsen",
+"y": 2002
+},
+{
+"id": "tt1848188",
+"l": "MEK 8",
+"q": "tvSeries",
+"s": "Stefan Richter, Felix Lampe-Jovanovic",
+"y": 2011
 }
 ],
 "q:fabrizio ferracane": [
@@ -6091,6 +6174,64 @@
 "l": "Gemma Jones",
 "q": null,
 "s": "Production Department, Chuggington (2008)",
+"y": null
+}
+],
+"q:genki kawamura": [
+{
+"id": "nm2929057",
+"l": "Genki Kawamura",
+"q": null,
+"s": "Director, Exit 8 (2025)",
+"y": null
+},
+{
+"id": "nm0620132",
+"l": "Genji Nakamura",
+"q": null,
+"s": "Director, Joshi gakusei: O-isha-san gokko (1979)",
+"y": null
+},
+{
+"id": "nm11050293",
+"l": "Natsuki Kawamura",
+"q": null,
+"s": "Actress, The Forest of Love (2019)",
+"y": null
+},
+{
+"id": "nm3166085",
+"l": "Yuki Kawamura",
+"q": null,
+"s": "Director, Mirror of the Bride (2012)",
+"y": null
+},
+{
+"id": "nm1377484",
+"l": "Aki Kawamura",
+"q": null,
+"s": "Actress, Kakuto (2002)",
+"y": null
+},
+{
+"id": "nm3644544",
+"l": "Yuki Kawamura",
+"q": null,
+"s": "Animation Department, Evangelion: 1.0 You Are (Not) Alone (2007)",
+"y": null
+},
+{
+"id": "nm17151977",
+"l": "Yuki Kawamura",
+"q": null,
+"s": "Actress, I, the Executioner (1968)",
+"y": null
+},
+{
+"id": "nm1126361",
+"l": "Masayuki Kawamura",
+"q": null,
+"s": "Actor, Red Pier (1958)",
 "y": null
 }
 ],
@@ -9203,6 +9344,64 @@
 "y": null
 }
 ],
+"q:kana asumi": [
+{
+"id": "nm2571848",
+"l": "Kana Asumi",
+"q": null,
+"s": "Actress, Grand Blue Dreaming (2018-2026)",
+"y": null
+},
+{
+"id": "tt0263418",
+"l": "Hana-tsumi nikki",
+"q": "movie",
+"s": "Hideko Takamine, Kuniko Ashihara",
+"y": 1939
+},
+{
+"id": "tt4337200",
+"l": "Hana no tsumi",
+"q": "movie",
+"s": "",
+"y": 1918
+},
+{
+"id": "tt19882616",
+"l": "Sumit Sourav: Vansh Ka Naash",
+"q": "tvSpecial",
+"s": "Sumit Sourav",
+"y": 2022
+},
+{
+"id": "tt2399527",
+"l": "Paper Bunnies",
+"q": "movie",
+"s": "Bakarhythm, Ryo Fukawa",
+"y": 2012
+},
+{
+"id": "nm0437033",
+"l": "Asami Kanai",
+"q": null,
+"s": "Actress, Battle Royale (2000)",
+"y": null
+},
+{
+"id": "nm15119616",
+"l": "Asami Kaba",
+"q": null,
+"s": "Actress, Sweet Moratorium (2023)",
+"y": null
+},
+{
+"id": "tt3906056",
+"l": "Kodomo no jikan: Yasumi jikan ~Anata ga watashi ni kureta mono~",
+"q": "video",
+"s": "Mai Kadowaki, Eri Kitamura",
+"y": 2007
+}
+],
 "q:kasia smutniak": [
 {
 "id": "nm0810738",
@@ -9384,6 +9583,29 @@
 "q": "musicVideo",
 "s": "Lefteris Vazaios, Vanessa Antoniou",
 "y": 2023
+}
+],
+"q:kazunari ninomiya": [
+{
+"id": "nm0632497",
+"l": "Kazunari Ninomiya",
+"q": null,
+"s": "Actor, Letters from Iwo Jima (2006)",
+"y": null
+},
+{
+"id": "tt16961260",
+"l": "Ninomiya Kazunari shuen - Sensuikan Cappellini-go no Boken - Hoso chokuzen midokoro SP",
+"q": "tvSpecial",
+"s": "Kasumi Arimura, Francesco Bellissimo",
+"y": 2021
+},
+{
+"id": "nm4985435",
+"l": "Kazunori Nomiya",
+"q": null,
+"s": "Actor, Gakuen Handsome (2016)",
+"y": null
 }
 ],
 "q:keir dullea": [
@@ -9708,6 +9930,64 @@
 "y": null
 }
 ],
+"q:kitamura eri": [
+{
+"id": "nm1543296",
+"l": "Eri Kitamura",
+"q": null,
+"s": "Actress, Puella Magi Madoka Magica (2011)",
+"y": null
+},
+{
+"id": "nm15831816",
+"l": "Erii Kitamura",
+"q": null,
+"s": "Camera and Electrical Department, House of Ninjas (2024)",
+"y": null
+},
+{
+"id": "nm18905375",
+"l": "Eri Kitamura",
+"q": null,
+"s": "Makeup Department, Mrs. Green Apple: Dear (2024)",
+"y": null
+},
+{
+"id": "nm4391860",
+"l": "Erica Kitamura",
+"q": null,
+"s": "Actress, Bloom (2011)",
+"y": null
+},
+{
+"id": "nm0457565",
+"l": "Ryūhei Kitamura",
+"q": null,
+"s": "Director, The Midnight Meat Train (2008)",
+"y": null
+},
+{
+"id": "nm3065061",
+"l": "Takumi Kitamura",
+"q": null,
+"s": "Actor, Let Me Eat Your Pancreas (2017)",
+"y": null
+},
+{
+"id": "nm0457556",
+"l": "Kazuki Kitamura",
+"q": null,
+"s": "Actor, Silent Parade (2022)",
+"y": null
+},
+{
+"id": "nm10208354",
+"l": "Yuyu Kitamura",
+"q": null,
+"s": "Actress, Dead Boy Detectives (2024)",
+"y": null
+}
+],
 "q:koreeda hirokazu": [
 {
 "id": "nm0466153",
@@ -9750,6 +10030,15 @@
 "q": "movie",
 "s": "Hirokazu Koreeda, Ang Lee",
 "y": 2020
+}
+],
+"q:kotone hanase e nana komatsu": [
+{
+"id": "nm2822346",
+"l": "Nozomi Yamamoto",
+"q": null,
+"s": "Actress, Yona of the Dawn (2014-2015)",
+"y": null
 }
 ],
 "q:kunzum thakuri": [
@@ -12116,6 +12405,15 @@
 "y": 2020
 }
 ],
+"q:mizuhashi kaori": [
+{
+"id": "nm0594646",
+"l": "Kaori Mizuhashi",
+"q": null,
+"s": "Actress, The Legend of Zelda: Ocarina of Time (1998)",
+"y": null
+}
+],
 "q:mone kamishiraishi": [
 {
 "id": "nm4759838",
@@ -12405,6 +12703,64 @@
 "l": "Naomi Ackerman",
 "q": null,
 "s": "Actress, What Might Be Under the Bed (2010)",
+"y": null
+}
+],
+"q:naru asanuma": [
+{
+"id": "nm16476273",
+"l": "Naru Asanuma",
+"q": null,
+"s": "Actor, Exit 8 (2025)",
+"y": null
+},
+{
+"id": "nm2567228",
+"l": "Shintarō Asanuma",
+"q": null,
+"s": "Actor, Xenoblade Chronicles (2010)",
+"y": null
+},
+{
+"id": "nm15348627",
+"l": "Miu Asanuma",
+"q": null,
+"s": "Actress, Kamen Rider My-Th (2026)",
+"y": null
+},
+{
+"id": "nm11649535",
+"l": "Kaoru Asanuma",
+"q": null,
+"s": "Animation Department, Weathering with You (2019)",
+"y": null
+},
+{
+"id": "tt23132610",
+"l": "The Alfee: Kibou no kane ga naru asa ni",
+"q": "musicVideo",
+"s": "",
+"y": 1999
+},
+{
+"id": "nm6508772",
+"l": "Yasunari Asanuma",
+"q": null,
+"s": "Production Department, Appleseed Alpha (2014)",
+"y": null
+},
+{
+"id": "nm17422072",
+"l": "Miyu Asanuma",
+"q": null,
+"s": "Actress, Baree Danshi! (2025)",
+"y": null
+},
+{
+"id": "nm14828589",
+"l": "Toshinobu Asanuma",
+"q": null,
+"s": null,
 "y": null
 }
 ],
@@ -13903,6 +14259,15 @@
 "q": null,
 "s": "Sound Department, Un giorno d'estate (2024)",
 "y": null
+}
+],
+"q:puella magi madoka magica the movie il risveglio di walpurgis": [
+{
+"id": "tt14521412",
+"l": "Puella Magi Madoka Magica the Movie -Walpurgisnacht Rising-",
+"q": "movie",
+"s": "Kana Asumi, Emiri Kato",
+"y": 2026
 }
 ],
 "q:puella magi madoka magica the movie il risveglio di walpurgisnacht": [
@@ -18069,6 +18434,64 @@
 "y": null
 }
 ],
+"q:tomoyo kurosawa": [
+{
+"id": "nm3961240",
+"l": "Tomoyo Kurosawa",
+"q": null,
+"s": "Actress, Godzilla Minus Zero (2026)",
+"y": null
+},
+{
+"id": "nm6662487",
+"l": "Atsumi Tanezaki",
+"q": null,
+"s": "Actress, Spy x Family (2022-2025)",
+"y": null
+},
+{
+"id": "nm1233112",
+"l": "Momoko Kurasawa",
+"q": null,
+"s": "Actress, Dead or Alive (1999)",
+"y": null
+},
+{
+"id": "nm3562540",
+"l": "Tomoko Karasawa",
+"q": null,
+"s": "Makeup Department, GACHI-BAN: WORST MAX (2012)",
+"y": null
+},
+{
+"id": "nm9620567",
+"l": "Tomoko Kuroiwa",
+"q": null,
+"s": "Animation Department, Sword for Truth (1990)",
+"y": null
+},
+{
+"id": "nm6360025",
+"l": "Tomoko Yunosawa",
+"q": null,
+"s": "Animation Department, Megazone 23 Part II: Please Give Me Your Secret (1986)",
+"y": null
+},
+{
+"id": "nm14138780",
+"l": "Tomoko Kurokawa",
+"q": null,
+"s": "Actress, Onpaku (2022)",
+"y": null
+},
+{
+"id": "nm19078481",
+"l": "Tomoyo Kubokawa",
+"q": null,
+"s": "Actress, Disgaea 4: A Promise Revisited (2014)",
+"y": null
+}
+],
 "q:tony gilroy": [
 {
 "id": "nm0006904",
@@ -19441,6 +19864,64 @@
 "l": "Xochitl Gonzalez",
 "q": null,
 "s": "Director, Stuck (2003)",
+"y": null
+}
+],
+"q:yamato kochi": [
+{
+"id": "nm15270160",
+"l": "Yamato Kochi",
+"q": null,
+"s": "Actor, Exit 8 (2025)",
+"y": null
+},
+{
+"id": "tt0451845",
+"l": "Yamato",
+"q": "movie",
+"s": "Takashi Sorimachi, Shidô Nakamura",
+"y": 2005
+},
+{
+"id": "nm0837523",
+"l": "Tomokazu Sugita",
+"q": null,
+"s": "Actor, Gintama (2006-2021)",
+"y": null
+},
+{
+"id": "tt1155765",
+"l": "My Darling of the Mountains",
+"q": "movie",
+"s": "Tsuyoshi Kusanagi, Ryô Kase",
+"y": 2008
+},
+{
+"id": "tt3069488",
+"l": "Daibutsu sama to kodomotachi",
+"q": "movie",
+"s": "Ayako Akabori, Yoshimasa Chiba",
+"y": 1952
+},
+{
+"id": "tt7844206",
+"l": "Kochiyama to jikâzamûri",
+"q": "movie",
+"s": "Kikusaburô Kawai, Tsumanosukê Bandô",
+"y": 1929
+},
+{
+"id": "tt11306918",
+"l": "Kochiyama to jiâzamûrai",
+"q": "movie",
+"s": "Yôtarô Katsumi, Teruko Uraji",
+"y": 1928
+},
+{
+"id": "nm15158038",
+"l": "Hiroshi Yokoyama",
+"q": null,
+"s": "Art Department, Air Buster: Trouble Specialty Raid Unit (1990)",
 "y": null
 }
 ],
