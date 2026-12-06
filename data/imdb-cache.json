@@ -835,6 +835,122 @@
 "y": 2008
 }
 ],
+"q:anthony mackie": [
+{
+"id": "nm1107001",
+"l": "Anthony Mackie",
+"q": null,
+"s": "Actor, The Hurt Locker (2008)",
+"y": null
+},
+{
+"id": "tt31195525",
+"l": "Shark Beach with Anthony Mackie",
+"q": "movie",
+"s": "Anthony Mackie, Brett Ryan",
+"y": 2024
+},
+{
+"id": "tt35681410",
+"l": "Captain America: Brave New World - 3 Capitani: Anthony Mackie, Francesco Totti, Alessandro Del Piero",
+"q": "short",
+"s": "Alessandro Del Piero, Anthony Mackie",
+"y": 2025
+},
+{
+"id": "nm15176108",
+"l": "Anthony Mackie Jr.",
+"q": null,
+"s": "Actor, Twisted Metal (2023)",
+"y": null
+},
+{
+"id": "tt5226206",
+"l": "Captain America: On Set with Anthony Mackie Cut the Check!",
+"q": "video",
+"s": "Chris Evans, Anthony Mackie",
+"y": 2014
+},
+{
+"id": "tt32919797",
+"l": "Shark Beach with Anthony Mackie: Gulf Coast",
+"q": "tvSpecial",
+"s": "Anthony Mackie",
+"y": 2023
+},
+{
+"id": "nm19152073",
+"l": "Anthony Mackie",
+"q": null,
+"s": "Actor, The Marriage Clause (2026)",
+"y": null
+},
+{
+"id": "nm19137525",
+"l": "Anthony MacDonald Keyes",
+"q": null,
+"s": "Animation Department, Grand Theft Auto VI (2026)",
+"y": null
+}
+],
+"q:anthony russo": [
+{
+"id": "nm0751577",
+"l": "Anthony Russo",
+"q": null,
+"s": "Producer, Everything Everywhere All at Once (2022)",
+"y": null
+},
+{
+"id": "nm5035040",
+"l": "Erik Anthony Russo",
+"q": null,
+"s": "Actor, The Handyman (2025)",
+"y": null
+},
+{
+"id": "nm2729534",
+"l": "Anthony Lorusso",
+"q": null,
+"s": "Set Decorator, Jesus y sus Milagros",
+"y": null
+},
+{
+"id": "nm18385780",
+"l": "Anthony Russo",
+"q": null,
+"s": "Writer, Extraction 3 (2027)",
+"y": null
+},
+{
+"id": "nm0750968",
+"l": "Tony Russel",
+"q": null,
+"s": "Actor, The Last Charge (1962)",
+"y": null
+},
+{
+"id": "nm0751576",
+"l": "Anthony Russo",
+"q": null,
+"s": "Actor, Mail Order Bride (2003)",
+"y": null
+},
+{
+"id": "nm18467148",
+"l": "Dominic Russo",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "nm13247130",
+"l": "Anthony Russo",
+"q": null,
+"s": "Actor, Inverness ft. Anthony Russo & Kang Daniel: State of Wonder (2021)",
+"y": null
+}
+],
 "q:aoi yuki": [
 {
 "id": "nm2976492",
@@ -1255,6 +1371,57 @@
 "q": null,
 "s": null,
 "y": null
+}
+],
+"q:avengers doomsday": [
+{
+"id": "tt21357150",
+"l": "Avengers: Doomsday",
+"q": "movie",
+"s": "Robert Downey Jr., Pedro Pascal",
+"y": 2026
+},
+{
+"id": "tt48310712",
+"l": "Doomsday Avengers",
+"q": "movie",
+"s": "Eli Cottle, Sydney Culbertson",
+"y": 2026
+},
+{
+"id": "tt51867931",
+"l": "Avengers: Doomsday: Ninja Z Movie",
+"q": "short",
+"s": "Cooper Asay, Ethan Frame",
+"y": 2026
+},
+{
+"id": "tt37028024",
+"l": "Avengers: Doomsday Behind the Scenes of in Production Spot",
+"q": "video",
+"s": "La Roga",
+"y": 2025
+},
+{
+"id": "tt26699418",
+"l": "Avengers: Doom of the World",
+"q": "movie",
+"s": "Patrick J. Amgar, Animago",
+"y": 2023
+},
+{
+"id": "tt43622745",
+"l": "Doomsday Messengers",
+"q": "musicVideo",
+"s": "Charles DeNatale, Kyle Fu",
+"y": 2026
+},
+{
+"id": "tt43733403",
+"l": "The Doomsday Messengers",
+"q": "musicVideo",
+"s": "Charles DeNatale, Peter Hawping Hsui",
+"y": 2026
 }
 ],
 "q:b meredith": [
@@ -2768,6 +2935,122 @@
 "q": "tvMovie",
 "s": "Rhiannon Fish, Mitchell Bourke",
 "y": 2024
+}
+],
+"q:chris evans": [
+{
+"id": "nm0262635",
+"l": "Chris Evans",
+"q": null,
+"s": "Actor, The Avengers (2012)",
+"y": null
+},
+{
+"id": "nm0262632",
+"l": "Chris Evans",
+"q": null,
+"s": "Writer, Don't Forget Your Toothbrush (1994-1995)",
+"y": null
+},
+{
+"id": "nm2973398",
+"l": "Chris Evans",
+"q": null,
+"s": "Second Unit or Assistant Director, Tomorrow, When the War Began (2010)",
+"y": null
+},
+{
+"id": "nm15483288",
+"l": "Chris Evans",
+"q": null,
+"s": "Producer, The Lock In (2026)",
+"y": null
+},
+{
+"id": "nm1659691",
+"l": "Christian Evans",
+"q": null,
+"s": "Art Department, The Book of Life (2014)",
+"y": null
+},
+{
+"id": "nm0262600",
+"l": "Christopher Evans",
+"q": null,
+"s": "Visual Effects, Willow (1988)",
+"y": null
+},
+{
+"id": "nm7127583",
+"l": "Chris Evans",
+"q": null,
+"s": "Self, Four Corners (2013)",
+"y": null
+},
+{
+"id": "nm4087470",
+"l": "Chris Evans",
+"q": null,
+"s": "Producer, Unt. Ryan DeForeest",
+"y": null
+}
+],
+"q:chris hemsworth": [
+{
+"id": "nm1165110",
+"l": "Chris Hemsworth",
+"q": null,
+"s": "Actor, The Avengers (2012)",
+"y": null
+},
+{
+"id": "tt13640382",
+"l": "Au Revoir, Chris Hemsworth",
+"q": "short",
+"s": "Pom Klementieff, Tom Cruise",
+"y": 2020
+},
+{
+"id": "tt38691426",
+"l": "Chris Hemsworth: A Road Trip to Remember",
+"q": "movie",
+"s": "Chris Hemsworth, Carlos Barrionuevo",
+"y": 2025
+},
+{
+"id": "tt12833014",
+"l": "Shark Beach with Chris Hemsworth",
+"q": "tvSpecial",
+"s": "Chris Hemsworth, Valerie Taylor",
+"y": 2021
+},
+{
+"id": "tt13196858",
+"l": "I'm Not Chris Hemsworth",
+"q": "short",
+"s": "Heidi Appe, Allison Walter",
+"y": 2022
+},
+{
+"id": "tt11714334",
+"l": "Limitless",
+"q": "tvSeries",
+"s": "Chris Hemsworth, Luke Zocchi",
+"y": 2022
+},
+{
+"id": "tt33396238",
+"l": "Chris Hemsworth and Arnold Schwarzenegger: Elevator Ride - Nobody Hits Like Netflix",
+"q": "video",
+"s": "Chris Hemsworth, Arnold Schwarzenegger",
+"y": 2023
+},
+{
+"id": "tt10393770",
+"l": "Ghostbusters: Chris Hemsworth is Kevin",
+"q": "video",
+"s": "Paul Feig, Walter Garcia",
+"y": 2016
 }
 ],
 "q:christian de sica": [
@@ -8435,6 +8718,64 @@
 "y": null
 }
 ],
+"q:joe russo": [
+{
+"id": "nm0751648",
+"l": "Joe Russo",
+"q": null,
+"s": "Director, Avengers: Endgame (2019)",
+"y": null
+},
+{
+"id": "nm2349665",
+"l": "Joe Russo",
+"q": null,
+"s": "Writer, The Inheritance (2024)",
+"y": null
+},
+{
+"id": "nm1332799",
+"l": "Joe Russo",
+"q": null,
+"s": "Visual Effects, I Know Who Killed Me (2007)",
+"y": null
+},
+{
+"id": "nm0751647",
+"l": "Joe Russo",
+"q": null,
+"s": "Additional Crew, Repo Men (2010)",
+"y": null
+},
+{
+"id": "nm7721646",
+"l": "Joe Russo",
+"q": null,
+"s": "Art Department, Fury (2014)",
+"y": null
+},
+{
+"id": "nm0751649",
+"l": "Joe Russo",
+"q": null,
+"s": "Camera and Electrical Department, Shakespeare in Love (1998)",
+"y": null
+},
+{
+"id": "nm6615054",
+"l": "Joe Russo",
+"q": null,
+"s": "Additional Crew, House of Cards (2013-2015)",
+"y": null
+},
+{
+"id": "nm9969469",
+"l": "Joe Russo",
+"q": null,
+"s": "Editorial Department, 60 Minutes (1987-1997)",
+"y": null
+}
+],
 "q:john c reilly": [
 {
 "id": "nm0000604",
@@ -13819,6 +14160,64 @@
 "y": null
 }
 ],
+"q:paul rudd": [
+{
+"id": "nm0748620",
+"l": "Paul Rudd",
+"q": null,
+"s": "Actor, Ant-Man (2015)",
+"y": null
+},
+{
+"id": "nm0748621",
+"l": "Paul Rudd",
+"q": null,
+"s": "Actor, Once Upon a Classic (1978)",
+"y": null
+},
+{
+"id": "tt1833001",
+"l": "Jason Segel & Paul Rudd Meet Rush",
+"q": "short",
+"s": "Paul Rudd, Rush",
+"y": 2011
+},
+{
+"id": "nm1344712",
+"l": "Paul Ruddy",
+"q": null,
+"s": "Casting Director, Creepshow (2021)",
+"y": null
+},
+{
+"id": "tt0976015",
+"l": "Ruddy Hell! It's Harry & Paul",
+"q": "tvSeries",
+"s": "Harry Enfield, Paul Whitehouse",
+"y": 2007
+},
+{
+"id": "tt2016967",
+"l": "Paul Rudd Pitches Harvey Weinstein",
+"q": "short",
+"s": "Paul Rudd, Harvey Weinstein",
+"y": 2011
+},
+{
+"id": "nm1635732",
+"l": "Paul Rudd",
+"q": null,
+"s": "Producer, Colour of War: The ANZACs (2004)",
+"y": null
+},
+{
+"id": "nm3602498",
+"l": "Paul Rudd",
+"q": null,
+"s": "Actor, Love Hate (2009)",
+"y": null
+}
+],
 "q:paw patrol missione dinosauri": [
 {
 "id": "tt29356163",
@@ -15179,6 +15578,64 @@
 "q": "video",
 "s": "Leonard Horowitz, Sherri Kane",
 "y": 2016
+}
+],
+"q:robert downey jr": [
+{
+"id": "nm0000375",
+"l": "Robert Downey Jr.",
+"q": null,
+"s": "Actor, Iron Man (2008)",
+"y": null
+},
+{
+"id": "tt26387361",
+"l": "Robert Downey Jr: High Altitude",
+"q": "movie",
+"s": "Krishnan Guru-Murthy, Jimmy Kimmel",
+"y": 2023
+},
+{
+"id": "tt50645922",
+"l": "The Many Lives of Robert Downey Jr",
+"q": "movie",
+"s": "Robert Downey Jr., Krishnan Guru-Murthy",
+"y": 2026
+},
+{
+"id": "tt2087970",
+"l": "The American Cinematheque Tribute to Robert Downey Jr",
+"q": "tvSpecial",
+"s": "Robert Downey Jr., Mel Gibson",
+"y": 2011
+},
+{
+"id": "tt37873650",
+"l": "Robert Downey Jr. Video Portrait",
+"q": "video",
+"s": "",
+"y": 2004
+},
+{
+"id": "tt3781448",
+"l": "Untitled Showtime/Robert Downey Jr. Project",
+"q": "tvMovie",
+"s": "",
+"y": null
+},
+{
+"id": "tt33090459",
+"l": "Robert Downey Jr. Live, Talk Shop Live TV",
+"q": "movie",
+"s": "Robert Downey Jr.",
+"y": 2023
+},
+{
+"id": "tt8420738",
+"l": "Untitled YouTube/Robert Downey Jr. Docuseries",
+"q": "tvMiniSeries",
+"s": "",
+"y": null
 }
 ],
 "q:rocky 50 anniversario": [
