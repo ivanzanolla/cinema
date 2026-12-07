@@ -29,6 +29,64 @@
 "y": 2000
 }
 ],
+"q:8 ban deguchi": [
+{
+"id": "tt35222590",
+"l": "Exit 8",
+"q": "movie",
+"s": "Kazunari Ninomiya, Yamato Kochi",
+"y": 2025
+},
+{
+"id": "tt30387627",
+"l": "The Exit 8",
+"q": "videoGame",
+"s": "Adventure, Horror, Mystery",
+"y": 2023
+},
+{
+"id": "nm6326433",
+"l": "Andries Van de Gucht",
+"q": null,
+"s": "Camera and Electrical Department, The Count of Monte Cristo (2024)",
+"y": null
+},
+{
+"id": "nm13416513",
+"l": "Roman Deguchi",
+"q": null,
+"s": "Self, SBS World News (2024)",
+"y": null
+},
+{
+"id": "nm18423351",
+"l": "Olivier Van de Gucht",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "nm11547322",
+"l": "Shun Deguchi",
+"q": null,
+"s": "Animation Department, Sakura Wars (2019)",
+"y": null
+},
+{
+"id": "nm5509855",
+"l": "Bryan Deguchi",
+"q": null,
+"s": "Cinematographer, Drown (2010)",
+"y": null
+},
+{
+"id": "nm1847513",
+"l": "Ann Vande Gucht",
+"q": null,
+"s": "Actress, La visite (2004)",
+"y": null
+}
+],
 "q:a adamson": [
 {
 "id": "nm15050344",
