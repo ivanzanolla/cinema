@@ -534,6 +534,57 @@
 "y": 2018
 }
 ],
+"q:amanda seyfried": [
+{
+"id": "nm1086543",
+"l": "Amanda Seyfried",
+"q": null,
+"s": "Actress, Les Misérables (2012)",
+"y": null
+},
+{
+"id": "nm8830922",
+"l": "Amanda Seyfried",
+"q": null,
+"s": "Actress, We Used to Be Cool (2016)",
+"y": null
+},
+{
+"id": "tt1637688",
+"l": "In Time",
+"q": "movie",
+"s": "Justin Timberlake, Amanda Seyfried",
+"y": 2011
+},
+{
+"id": "nm12356647",
+"l": "Amanda Seyfried",
+"q": null,
+"s": "Actress, Bundeloafe II: The Return of Jaffar (2013)",
+"y": null
+},
+{
+"id": "tt29628947",
+"l": "Jennifer's Body: Video Diary - Amanda Seyfried",
+"q": "video",
+"s": "Amanda Seyfried",
+"y": 2009
+},
+{
+"id": "nm5967337",
+"l": "Amanda Siegfried",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "tt1420152",
+"l": "I (Almost) Got Away with It",
+"q": "tvSeries",
+"s": "Bill Ratner, Steve C. Porter",
+"y": 2010
+}
+],
 "q:andrea riseborough": [
 {
 "id": "nm2057859",
@@ -1482,6 +1533,7 @@
 "y": 2026
 }
 ],
+"q:avengers doomsday infinity vision": [],
 "q:b meredith": [
 {
 "id": "nm0940967",
@@ -2018,6 +2070,64 @@
 "l": "Bill Henderson",
 "q": null,
 "s": "Actor, Clue (1985)",
+"y": null
+}
+],
+"q:billy evans": [
+{
+"id": "nm14476965",
+"l": "Billy Evans",
+"q": null,
+"s": "Self, You Can See Everything (2026)",
+"y": null
+},
+{
+"id": "nm2077747",
+"l": "Billy Evans",
+"q": null,
+"s": "Actor, Love Math (2005)",
+"y": null
+},
+{
+"id": "nm5703966",
+"l": "William B. Evans",
+"q": null,
+"s": "Additional Crew, The Instigators (2024)",
+"y": null
+},
+{
+"id": "nm9580506",
+"l": "Billy Evans",
+"q": null,
+"s": "Self, The Sheriffs Are Coming (2018)",
+"y": null
+},
+{
+"id": "nm6361534",
+"l": "Billy Joe Evans",
+"q": null,
+"s": "Transportation Department, Black Panther (2018)",
+"y": null
+},
+{
+"id": "nm16090691",
+"l": "Billy Evans",
+"q": null,
+"s": "Director, Melvin's Unusual Appetite (2024)",
+"y": null
+},
+{
+"id": "nm0262574",
+"l": "Billy Evans",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "nm18817132",
+"l": "Billy Evans",
+"q": null,
+"s": "Composer, Rewrite (2026)",
 "y": null
 }
 ],
@@ -2928,6 +3038,122 @@
 "y": null
 }
 ],
+"q:cecile de france": [
+{
+"id": "nm0208426",
+"l": "Cécile de France",
+"q": null,
+"s": "Actress, The Spanish Apartment (2002)",
+"y": null
+},
+{
+"id": "tt10588996",
+"l": "Cécile de France est Clint Eastwood",
+"q": "video",
+"s": "Cécile de France, Louis Bompard",
+"y": 2011
+},
+{
+"id": "tt39000390",
+"l": "IMA Ça Tourne en Ile de France 2025",
+"q": "short",
+"s": "Jade Buchet, Christophe Chêne-Cailleteau",
+"y": 2025
+},
+{
+"id": "tt34581178",
+"l": "Berlioz: La damnation de Faust - Jubilé de l'Orchestre national de France",
+"q": "tvMovie",
+"s": "Frédéric Caton, Stéphanie d'Oustrac",
+"y": 2024
+},
+{
+"id": "tt27689208",
+"l": "Bienvenue en Ile-de-France",
+"q": "tvSeries",
+"s": "Victoire Sikora, Anne-Sophie Guerrier",
+"y": 2023
+},
+{
+"id": "tt7591820",
+"l": "Au coeur de l'Île de France",
+"q": "short",
+"s": "",
+"y": 1954
+},
+{
+"id": "tt12030776",
+"l": "Actualités régionales Île-de-France - FR3 Île-de-France",
+"q": "tvSeries",
+"s": "Kylie Minogue, Thierry Pathé",
+"y": 1972
+},
+{
+"id": "tt8822840",
+"l": "19/20 Paris Ile de France",
+"q": "tvSeries",
+"s": "Jean-Noël Mirande, Pierre Lacombe",
+"y": 1997
+}
+],
+"q:charlotte gainsbourg": [
+{
+"id": "nm0001250",
+"l": "Charlotte Gainsbourg",
+"q": null,
+"s": "Actress, Antichrist (2009)",
+"y": null
+},
+{
+"id": "tt6863100",
+"l": "Serge Gainsbourg and Charlotte Gainsbourg: Lemon Incest",
+"q": "musicVideo",
+"s": "Charlotte Gainsbourg, Serge Gainsbourg",
+"y": 1984
+},
+{
+"id": "tt28115575",
+"l": "Charlotte Gainsbourg - I'm a Lie",
+"q": "musicVideo",
+"s": "Charlotte Gainsbourg",
+"y": 2018
+},
+{
+"id": "tt28115449",
+"l": "Charlotte Gainsbourg - Deadly Valentine",
+"q": "musicVideo",
+"s": "Charlotte Gainsbourg, Alice Attal",
+"y": 2017
+},
+{
+"id": "tt28115570",
+"l": "Charlotte Gainsbourg - Les Oxalis",
+"q": "musicVideo",
+"s": "Charlotte Gainsbourg",
+"y": 2017
+},
+{
+"id": "tt28115350",
+"l": "Charlotte Gainsbourg: 5:55",
+"q": "musicVideo",
+"s": "Charlotte Gainsbourg",
+"y": 2007
+},
+{
+"id": "tt8916620",
+"l": "Charlotte Gainsbourg: Sylvia Says",
+"q": "musicVideo",
+"s": "Vera Bulder, Kris DeGirolamo",
+"y": 2018
+},
+{
+"id": "tt1747969",
+"l": "Charlotte Gainsbourg effrontément",
+"q": "tvMovie",
+"s": "Charlotte Gainsbourg, Lucien Gainsbourg",
+"y": 2010
+}
+],
 "q:chime youdon gurung": [
 {
 "id": "nm19010090",
@@ -3167,6 +3393,64 @@
 "q": "movie",
 "s": "Christian De Sica, Pasquale Petrolo",
 "y": 2026
+}
+],
+"q:christopher abbott": [
+{
+"id": "nm3571592",
+"l": "Christopher Abbott",
+"q": null,
+"s": "Actor, It Comes at Night (2017)",
+"y": null
+},
+{
+"id": "nm2421117",
+"l": "Christopher Abbott",
+"q": null,
+"s": "Producer, City of Dreamers (2012)",
+"y": null
+},
+{
+"id": "nm15692452",
+"l": "Christopher Abbott",
+"q": null,
+"s": "Actor, Jesse Marchant: Every Eye Open (2014)",
+"y": null
+},
+{
+"id": "nm0991450",
+"l": "Geoffrey Abbott",
+"q": null,
+"s": "Actor, Victorians Uncovered (2001)",
+"y": null
+},
+{
+"id": "nm9719151",
+"l": "Christopher Abbott",
+"q": null,
+"s": "Voice Actor, Blade of Honor (2017)",
+"y": null
+},
+{
+"id": "nm4851298",
+"l": "Christopher Abbott",
+"q": null,
+"s": "Actor, 5 Minutes (2012)",
+"y": null
+},
+{
+"id": "nm17390033",
+"l": "Christopher Abbott",
+"q": null,
+"s": "Self, Prairie Prophecy (2025)",
+"y": null
+},
+{
+"id": "nm6702979",
+"l": "Christopher Abbott",
+"q": null,
+"s": "Self, A Renaissance Reborn",
+"y": null
 }
 ],
 "q:claudia pandolfi": [
@@ -4673,6 +4957,50 @@
 "q": "video",
 "s": "",
 "y": 2014
+}
+],
+"q:dune parte 2": [
+{
+"id": "tt31378509",
+"l": "Dune: Part Three",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2026
+},
+{
+"id": "tt15239678",
+"l": "Dune: Part Two",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2024
+},
+{
+"id": "tt0000132",
+"l": "Card Party",
+"q": "short",
+"s": "Octavie Huvier, Gaston Méliès",
+"y": 1896
+},
+{
+"id": "tt0354500",
+"l": "Le dessous des cartes d'une partie de whist",
+"q": "tvMovie",
+"s": "Malka Ribowska, Isabelle De Funès",
+"y": 1971
+},
+{
+"id": "tt1820740",
+"l": "Interrupted Card Party",
+"q": "short",
+"s": "",
+"y": 1907
+},
+{
+"id": "tt3150966",
+"l": "Rise of the Footsoldier: Part II",
+"q": "movie",
+"s": "Charlie Heaton, Steven Berkoff",
+"y": 2015
 }
 ],
 "q:dune parte uno": [
@@ -7102,6 +7430,15 @@
 "y": 2023
 }
 ],
+"q:gregory gadebois": [
+{
+"id": "nm1687610",
+"l": "Grégory Gadebois",
+"q": null,
+"s": "Actor, Angel & Tony (2010)",
+"y": null
+}
+],
 "q:hanns zischler": [
 {
 "id": "nm0957193",
@@ -7703,6 +8040,22 @@
 "q": "movie",
 "s": "Zac Efron, Taylor Swift",
 "y": 2012
+}
+],
+"q:il caso marie claire": [
+{
+"id": "tt35494574",
+"l": "Women on Trial",
+"q": "movie",
+"s": "Charlotte Gainsbourg, Cécile de France",
+"y": 2026
+},
+{
+"id": "tt33501680",
+"l": "Breaking the Silence: The Maria Soledad Case",
+"q": "movie",
+"s": "Eduardo De Los Reyes",
+"y": 2024
 }
 ],
 "q:il gatto col cappello": [
@@ -20498,6 +20851,64 @@
 "y": null
 }
 ],
+"q:you can see everything": [
+{
+"id": "tt45368240",
+"l": "You Can See Everything",
+"q": "movie",
+"s": "Amanda Seyfried, Christopher Abbott",
+"y": 2026
+},
+{
+"id": "nm17695451",
+"l": "Abdullah Yilmaz",
+"q": null,
+"s": "Makeup Department, Villa Coral (2026)",
+"y": null
+},
+{
+"id": "tt2123965",
+"l": "I Can See Everything",
+"q": "short",
+"s": "",
+"y": 2008
+},
+{
+"id": "tt0066181",
+"l": "On a Clear Day You Can See Forever",
+"q": "movie",
+"s": "Barbra Streisand, Yves Montand",
+"y": 1970
+},
+{
+"id": "tt6619442",
+"l": "Can You See Me?",
+"q": "movie",
+"s": "Brenda Jo Reutebuch, Alan Maki",
+"y": null
+},
+{
+"id": "tt13384564",
+"l": "Can You See Us?",
+"q": "movie",
+"s": "Thabo Kaamba, Kangwa Chileshe",
+"y": 2022
+},
+{
+"id": "tt28313157",
+"l": "Taylor Swift: I Can See You (Taylor's Version)",
+"q": "musicVideo",
+"s": "Alexander Bracq, Presley Cash",
+"y": 2023
+},
+{
+"id": "tt15742904",
+"l": "What You Can See from here",
+"q": "movie",
+"s": "Luna Wedler, Corinna Harfouch",
+"y": 2022
+}
+],
 "q:you can see everything lingua originale": [
 {
 "id": "tt45368240",
@@ -20678,6 +21089,64 @@
 "l": "Yukihiko Mizomoto",
 "q": null,
 "s": "Actor, Bad Moon Rising (2015)",
+"y": null
+}
+],
+"q:yvonnick muller": [
+{
+"id": "nm2099537",
+"l": "Yvo Muller",
+"q": null,
+"s": "Director, By a Hair (2019)",
+"y": null
+},
+{
+"id": "nm2249105",
+"l": "Annick Muller",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "nm3321990",
+"l": "Yannik Müller",
+"q": null,
+"s": "Actor, Hier kommt Lola (2010)",
+"y": null
+},
+{
+"id": "nm1126886",
+"l": "Yannick Muller",
+"q": null,
+"s": "Actress, Côté Balcon (2005)",
+"y": null
+},
+{
+"id": "nm17191336",
+"l": "Yannick Müller",
+"q": null,
+"s": "Cinematographer, Ayen GL: Bitch Bite (2024)",
+"y": null
+},
+{
+"id": "nm15373971",
+"l": "Yannick Müller",
+"q": null,
+"s": "Cinematographer, ZDFzoom (2022)",
+"y": null
+},
+{
+"id": "nm15909292",
+"l": "Yannick Muller",
+"q": null,
+"s": "Director, Malo fait du vélo (2024)",
+"y": null
+},
+{
+"id": "nm10439592",
+"l": "Yannick Mulder",
+"q": null,
+"s": "Actor, De Geheimzinnige Kist (2019)",
 "y": null
 }
 ],
