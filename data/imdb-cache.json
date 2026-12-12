@@ -6394,6 +6394,22 @@
 "y": null
 }
 ],
+"q:ferzan ozpetek": [
+{
+"id": "nm0654858",
+"l": "Ferzan Özpetek",
+"q": null,
+"s": "Director, The Ignorant Fairies (2001)",
+"y": null
+},
+{
+"id": "tt0179841",
+"l": "Harem Suare",
+"q": "movie",
+"s": "Marie Gillain, Alex Descas",
+"y": 1999
+}
+],
 "q:filippo timi": [
 {
 "id": "nm0863599",
@@ -7133,6 +7149,15 @@
 "l": "Masayuki Kawamura",
 "q": null,
 "s": "Actor, Red Pier (1958)",
+"y": null
+}
+],
+"q:geppi cucciari": [
+{
+"id": "nm2575030",
+"l": "Geppi Cucciari",
+"q": null,
+"s": "Actress, Diamonds (2024)",
 "y": null
 }
 ],
@@ -11894,6 +11919,29 @@
 "y": null
 }
 ],
+"q:luca argentero miguel angel silvestre": [
+{
+"id": "nm1775614",
+"l": "Miguel Ángel Silvestre",
+"q": null,
+"s": "Actor, Sin tetas no hay paraíso (2008-2009)",
+"y": null
+},
+{
+"id": "nm1925051",
+"l": "Miguel Angel De Luca",
+"q": null,
+"s": "Actor, Kiltro (2006)",
+"y": null
+},
+{
+"id": "nm8647412",
+"l": "Miguel Ángel Silvestre",
+"q": null,
+"s": "Sound Department, Perpetual Sadness (2014)",
+"y": null
+}
+],
 "q:luchino visconti": [
 {
 "id": "nm0899581",
@@ -12159,6 +12207,64 @@
 "l": "Manuel Zarpellon",
 "q": null,
 "s": "Director, Quattro giorni di assoluto silenzio (2011)",
+"y": null
+}
+],
+"q:mara venier": [
+{
+"id": "nm0893110",
+"l": "Mara Venier",
+"q": null,
+"s": "Actress, Un'emozione in più (1979)",
+"y": null
+},
+{
+"id": "nm18951510",
+"l": "Lara Menier",
+"q": null,
+"s": "Art Department, Unabomber (2026)",
+"y": null
+},
+{
+"id": "nm0894611",
+"l": "Mary Vernieu",
+"q": null,
+"s": "Casting Director, Knives Out (2019)",
+"y": null
+},
+{
+"id": "nm0076886",
+"l": "M.F. Bernier",
+"q": null,
+"s": "Actress, Zodiac (2007)",
+"y": null
+},
+{
+"id": "nm0070496",
+"l": "Mark Bender",
+"q": null,
+"s": "Director, The Limits of Thermal Travelling (1995)",
+"y": null
+},
+{
+"id": "nm0376990",
+"l": "Eva Henger",
+"q": null,
+"s": "Actress, Bastardi (2008)",
+"y": null
+},
+{
+"id": "nm1020345",
+"l": "Marc Senter",
+"q": null,
+"s": "Actor, The Lost (2006)",
+"y": null
+},
+{
+"id": "nm0340244",
+"l": "Marc S. Grenier",
+"q": null,
+"s": "Producer, Complètement Lycée (2021-2022)",
 "y": null
 }
 ],
@@ -13528,6 +13634,64 @@
 "y": null
 }
 ],
+"q:milena mancini": [
+{
+"id": "nm1573418",
+"l": "Milena Mancini",
+"q": null,
+"s": "Actress, Boys Cry (2018)",
+"y": null
+},
+{
+"id": "nm10452259",
+"l": "Milena Manfredini",
+"q": null,
+"s": "Writer, Camelôs (2018)",
+"y": null
+},
+{
+"id": "nm4474575",
+"l": "Serena Mancini",
+"q": null,
+"s": "Actress, Anda Daí (2026)",
+"y": null
+},
+{
+"id": "nm1780255",
+"l": "Leni Von Eckardt",
+"q": null,
+"s": "Production Management, Vigilantes Inc.: America's New Vote Suppression Hitmen (2024)",
+"y": null
+},
+{
+"id": "nm8249123",
+"l": "Siena Mancini",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "nm15777368",
+"l": "Ilenia Mancini",
+"q": null,
+"s": "Self, Aquiloni (2021)",
+"y": null
+},
+{
+"id": "nm4550917",
+"l": "Azucena Mancini",
+"q": null,
+"s": "Actor, At Knife's Edge (2010)",
+"y": null
+},
+{
+"id": "nm10158947",
+"l": "Maria Silena Mancilla",
+"q": null,
+"s": "Self, Maurizio Costanzo Show (1996)",
+"y": null
+}
+],
 "q:minami hamabe": [
 {
 "id": "nm4947538",
@@ -14096,6 +14260,64 @@
 "q": null,
 "s": "Animation Department, The Lotto (2017)",
 "y": null
+}
+],
+"q:nella gioia e nel dolore": [
+{
+"id": "tt39787583",
+"l": "Nella gioia e nel dolore",
+"q": "movie",
+"s": "Miguel Ángel Silvestre, Alvise Rigo",
+"y": 2026
+},
+{
+"id": "tt1693091",
+"l": "Visione di dolore e di morte nella regione Marsicana",
+"q": "short",
+"s": "",
+"y": 1915
+},
+{
+"id": "nm0173384",
+"l": "Eleanor Columbus",
+"q": null,
+"s": "Producer, Nosferatu (2024)",
+"y": null
+},
+{
+"id": "tt0167281",
+"l": "La mazurka del barone, della santa e del fico fiorone",
+"q": "movie",
+"s": "Ugo Tognazzi, Paolo Villaggio",
+"y": 1975
+},
+{
+"id": "tt5952516",
+"l": "Water and Sugar",
+"q": "movie",
+"s": "Adriana Chiesa Di Palma, Carlo Di Palma",
+"y": 2016
+},
+{
+"id": "tt33030140",
+"l": "La storia del Frank e della Nina",
+"q": "movie",
+"s": "Gabriele Monti, Ludovica Nasti",
+"y": 2024
+},
+{
+"id": "tt0071883",
+"l": "The Masked Thief",
+"q": "movie",
+"s": "Craig Hill, Ágata Lys",
+"y": 1971
+},
+{
+"id": "tt0167870",
+"l": "Dante nella vita e nei tempi suoi",
+"q": "movie",
+"s": "Guido Maraffi, Amleto Novelli",
+"y": 1922
 }
 ],
 "q:nessun dato disponibile": [],
@@ -16887,6 +17109,15 @@
 "l": "Sistine Rose Stallone",
 "q": null,
 "s": "Actress, 47 Meters Down: Uncaged (2019)",
+"y": null
+}
+],
+"q:sabrina ferilli": [
+{
+"id": "nm0272677",
+"l": "Sabrina Ferilli",
+"q": null,
+"s": "Actress, The Great Beauty (2013)",
 "y": null
 }
 ],
@@ -20608,6 +20839,43 @@
 "q": "short",
 "s": "Vanessa Redgrave",
 "y": 2018
+}
+],
+"q:vanessa scalera": [
+{
+"id": "nm2218544",
+"l": "Vanessa Scalera",
+"q": null,
+"s": "Actress, The Fire Within You (2026)",
+"y": null
+},
+{
+"id": "nm8303055",
+"l": "Vanesa Caldera",
+"q": null,
+"s": "Actress, I Married a Dumbass (2016)",
+"y": null
+},
+{
+"id": "nm16948018",
+"l": "Vanessa Scaletti",
+"q": null,
+"s": "Actress, Road to Christmas (2024)",
+"y": null
+},
+{
+"id": "nm1174723",
+"l": "Vanessa Pascale",
+"q": null,
+"s": "Actress, Flames of Life (2008)",
+"y": null
+},
+{
+"id": "nm1951473",
+"l": "Vanessa Scali",
+"q": null,
+"s": "Makeup Department, In the Time It Takes to Get There (2019)",
+"y": null
 }
 ],
 "q:vicky jenson": [
