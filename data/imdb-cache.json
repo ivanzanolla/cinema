@@ -3212,6 +3212,64 @@
 "y": null
 }
 ],
+"q:catherine lagaaia": [
+{
+"id": "nm15077498",
+"l": "Catherine Laga'aia",
+"q": null,
+"s": "Actress, Moana (2026)",
+"y": null
+},
+{
+"id": "nm11720655",
+"l": "Catherine Bagaaya",
+"q": null,
+"s": "Writer, 5@Home (2015-2018)",
+"y": null
+},
+{
+"id": "tt0112031",
+"l": "Catherine the Great",
+"q": "tvMovie",
+"s": "Catherine Zeta-Jones, Paul McGann",
+"y": 1995
+},
+{
+"id": "nm11054714",
+"l": "Catherine Bagaaya",
+"q": null,
+"s": "Writer, Girl from Mparo (2018)",
+"y": null
+},
+{
+"id": "nm17152478",
+"l": "Catherine Lagacé",
+"q": null,
+"s": "Additional Crew, Le printemps le plus long (2025)",
+"y": null
+},
+{
+"id": "nm5670004",
+"l": "Catherine Lagone",
+"q": null,
+"s": "Actress, The Time Machine (I Found at a Yardsale) (2011)",
+"y": null
+},
+{
+"id": "nm2019739",
+"l": "Catherine Lagaude",
+"q": null,
+"s": "Actress, Mon meilleur Noël (1981)",
+"y": null
+},
+{
+"id": "nm0481130",
+"l": "Catherine Lagarde",
+"q": null,
+"s": "Actress, Cinéma 16 (1981)",
+"y": null
+}
+],
 "q:cecile de france": [
 {
 "id": "nm0208426",
@@ -5351,6 +5409,64 @@
 "y": 1909
 }
 ],
+"q:dwayne johnson": [
+{
+"id": "nm0425005",
+"l": "Dwayne Johnson",
+"q": null,
+"s": "Actor, Black Adam (2022)",
+"y": null
+},
+{
+"id": "tt5260532",
+"l": "Untitled Dwayne Johnson Action Comedy",
+"q": "movie",
+"s": "",
+"y": null
+},
+{
+"id": "tt2198229",
+"l": "The Epic Journey of Dwayne 'the Rock' Johnson",
+"q": "video",
+"s": "Dwayne Johnson, Brian Adams",
+"y": 2012
+},
+{
+"id": "nm0426461",
+"l": "Dwayne Johnson-Cochran",
+"q": null,
+"s": "Writer, Heist 88 (2023)",
+"y": null
+},
+{
+"id": "tt15669294",
+"l": "Dwayne Johnson: You're Welcome",
+"q": "musicVideo",
+"s": "Dwayne Johnson, Auli'i Cravalho",
+"y": 2016
+},
+{
+"id": "tt15035834",
+"l": "Dwayne 'The Rock' Johnson: No Pain No Gain",
+"q": "movie",
+"s": "Gerry Conway, Dwayne Johnson",
+"y": 2020
+},
+{
+"id": "nm7063789",
+"l": "Sione Kelepi",
+"q": null,
+"s": "Actor, Central Intelligence (2016)",
+"y": null
+},
+{
+"id": "tt9113928",
+"l": "Dwayne Johnson: Embodying a Hero",
+"q": "video",
+"s": "Dwayne Johnson, Rawson Marshall Thurber",
+"y": 2018
+}
+],
 "q:ebenezer": [
 {
 "id": "tt38773219",
@@ -6468,6 +6584,22 @@
 "y": 1999
 }
 ],
+"q:ficarra picone": [
+{
+"id": "nm1220697",
+"l": "Salvatore Ficarra",
+"q": null,
+"s": "Actor, L'ora legale (2017)",
+"y": null
+},
+{
+"id": "nm1221522",
+"l": "Valentino Picone",
+"q": null,
+"s": "Actor, L'ora legale (2017)",
+"y": null
+}
+],
 "q:filippo timi": [
 {
 "id": "nm0863599",
@@ -6967,6 +7099,64 @@
 "q": "musicVideo",
 "s": "Matthew Benin, Christine Sava",
 "y": 2024
+}
+],
+"q:frankie adams": [
+{
+"id": "nm4213877",
+"l": "Frankie Adams",
+"q": null,
+"s": "Actress, Moana (2026)",
+"y": null
+},
+{
+"id": "tt22813358",
+"l": "Pieter T: Right Here feat. Frankie Adams",
+"q": "musicVideo",
+"s": "Frankie Adams, Pieter Tuhoro",
+"y": 2013
+},
+{
+"id": "nm0010971",
+"l": "Frank Adams",
+"q": null,
+"s": "Actor, Romance in the Rain (1934)",
+"y": null
+},
+{
+"id": "nm1933738",
+"l": "Frankie Adams",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "nm9009657",
+"l": "Frankie Adams",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "nm8185588",
+"l": "Frankie Adams",
+"q": null,
+"s": "Actor, The Promise of Piha (2017)",
+"y": null
+},
+{
+"id": "nm0012376",
+"l": "Frank Adonis",
+"q": null,
+"s": "Actor, GoodFellas (1990)",
+"y": null
+},
+{
+"id": "nm17605252",
+"l": "Frankie Treadaway",
+"q": null,
+"s": "Actor, Harry Potter and the Prisoner of Azkaban: Full-Cast Edition - Book 3 (2026)",
+"y": null
 }
 ],
 "q:furi nanase": [
@@ -9929,6 +10119,64 @@
 "q": "musicVideo",
 "s": "John Travolta, Olivia Newton-John",
 "y": 1978
+}
+],
+"q:john tui": [
+{
+"id": "nm1732270",
+"l": "John Tui",
+"q": null,
+"s": "Actor, Battleship (2012)",
+"y": null
+},
+{
+"id": "nm0876268",
+"l": "John Tuite",
+"q": null,
+"s": "Location Management, Murder Rooms: Mysteries of the Real Sherlock Holmes (2001)",
+"y": null
+},
+{
+"id": "nm18375416",
+"l": "John Tuinhoff",
+"q": null,
+"s": "Self, Bloodline Detectives (2024)",
+"y": null
+},
+{
+"id": "nm0001806",
+"l": "John Turturro",
+"q": null,
+"s": "Actor, Fading Gigolo (2013)",
+"y": null
+},
+{
+"id": "nm0000237",
+"l": "John Travolta",
+"q": null,
+"s": "Actor, Pulp Fiction (1994)",
+"y": null
+},
+{
+"id": "tt0455967",
+"l": "John Tucker Must Die",
+"q": "movie",
+"s": "Jesse Metcalfe, Ashanti",
+"y": 2006
+},
+{
+"id": "nm15127073",
+"l": "John Tuitele",
+"q": null,
+"s": "Actor, Growing Up Local (2023)",
+"y": null
+},
+{
+"id": "nm0002354",
+"l": "John Williams",
+"q": null,
+"s": "Music Department, Star Wars: Episode IV - A New Hope (1977)",
+"y": null
 }
 ],
 "q:johnny depp": [
@@ -14629,6 +14877,64 @@
 "y": 2026
 }
 ],
+"q:oceania": [
+{
+"id": "tt27419466",
+"l": "Moana",
+"q": "movie",
+"s": "Dwayne Johnson, Catherine Laga'aia",
+"y": 2026
+},
+{
+"id": "tt3521164",
+"l": "Moana",
+"q": "movie",
+"s": "Auli'i Cravalho, Dwayne Johnson",
+"y": 2016
+},
+{
+"id": "tt13622970",
+"l": "Moana 2",
+"q": "movie",
+"s": "Auli'i Cravalho, Dwayne Johnson",
+"y": 2024
+},
+{
+"id": "tt34857745",
+"l": "Oceania",
+"q": "short",
+"s": "Adil Bettahrat, Darina Al Joundi",
+"y": 2024
+},
+{
+"id": "tt1199787",
+"l": "Oceania",
+"q": "movie",
+"s": "Nick Battad, Mindy Chu",
+"y": 2008
+},
+{
+"id": "tt4990724",
+"l": "Oceania",
+"q": "short",
+"s": "",
+"y": 2015
+},
+{
+"id": "tt5546574",
+"l": "OCEANIA: Journey to the Center",
+"q": "movie",
+"s": "",
+"y": 2024
+},
+{
+"id": "tt2931072",
+"l": "The Smashing Pumpkins: Oceania 3D Live in NYC",
+"q": "video",
+"s": "Billy Corgan, Jeff Schroeder",
+"y": 2013
+}
+],
 "q:oliver reed": [
 {
 "id": "nm0001657",
@@ -16337,6 +16643,64 @@
 "l": "Rebecca Dayan",
 "q": null,
 "s": "Actress, Halston (2021)",
+"y": null
+}
+],
+"q:rena owen": [
+{
+"id": "/family-entertainment-guide/",
+"l": "Holiday Watch Guide",
+"q": null,
+"s": "Movies and shows to celebrate the holiday season",
+"y": null
+},
+{
+"id": "nm0654240",
+"l": "Rena Owen",
+"q": null,
+"s": "Actress, Star Wars: The Bad Batch (2021)",
+"y": null
+},
+{
+"id": "nm14954715",
+"l": "Rena Owen",
+"q": null,
+"s": "Production Department, Twisters (2024)",
+"y": null
+},
+{
+"id": "nm0001451",
+"l": "Queen Latifah",
+"q": null,
+"s": "Actress, Bringing Down the House (2003)",
+"y": null
+},
+{
+"id": "nm4948308",
+"l": "Rowena Oven",
+"q": null,
+"s": "Art Department, How I Live Now (2013)",
+"y": null
+},
+{
+"id": "nm0100903",
+"l": "Renee Bowen",
+"q": null,
+"s": "Stunts, Tomorrow, When the War Began (2010)",
+"y": null
+},
+{
+"id": "nm6488996",
+"l": "Jenna Owen",
+"q": null,
+"s": "Actress, Queen of Oz (2023)",
+"y": null
+},
+{
+"id": "nm9601820",
+"l": "Tina Louise Roberts",
+"q": null,
+"s": "Actress, Morbius (2022)",
 "y": null
 }
 ],
@@ -19748,6 +20112,64 @@
 "l": "Thomas R. Fiorella",
 "q": null,
 "s": "Transportation Department, All Good Things (2010)",
+"y": null
+}
+],
+"q:thomas kail": [
+{
+"id": "/best-of/",
+"l": "Best Of",
+"q": null,
+"s": "Discover this year's fan-favorite movies, TV series, stars, and more.",
+"y": null
+},
+{
+"id": "nm2371802",
+"l": "Thomas Kail",
+"q": null,
+"s": "Producer, Hamilton (2020)",
+"y": null
+},
+{
+"id": "nm10627290",
+"l": "Thomas Kaill",
+"q": null,
+"s": "Art Department, Game of Thrones (2019)",
+"y": null
+},
+{
+"id": "nm9822646",
+"l": "Stephen Kalyn",
+"q": null,
+"s": "Actor, Transplant (2020)",
+"y": null
+},
+{
+"id": "nm9482084",
+"l": "Thomas Kailer",
+"q": null,
+"s": "Self, Crimes That Made History (2017)",
+"y": null
+},
+{
+"id": "nm0437454",
+"l": "Tom Kane",
+"q": null,
+"s": "Actor, Star Wars: The Clone Wars (2008)",
+"y": null
+},
+{
+"id": "nm0858847",
+"l": "Gail Thomas",
+"q": null,
+"s": "Actress, Beavis and Butt-Head Do America (1996)",
+"y": null
+},
+{
+"id": "nm0443181",
+"l": "Stephen Kay",
+"q": null,
+"s": "Director, Get Carter (2000)",
 "y": null
 }
 ],
