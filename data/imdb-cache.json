@@ -3852,6 +3852,64 @@
 "y": null
 }
 ],
+"q:christopher walken": [
+{
+"id": "nm0000686",
+"l": "Christopher Walken",
+"q": null,
+"s": "Actor, Catch Me If You Can (2002)",
+"y": null
+},
+{
+"id": "tt0433446",
+"l": "Saturday Night Live: The Best of Christopher Walken",
+"q": "tvSpecial",
+"s": "Christopher Walken, Rachel Dratch",
+"y": 2004
+},
+{
+"id": "tt13618404",
+"l": "The Comfort of Strangers: Interview with Actor Christopher Walken",
+"q": "video",
+"s": "Christopher Walken",
+"y": 2020
+},
+{
+"id": "tt2651240",
+"l": "Cooking with Christopher Walken",
+"q": "short",
+"s": "Richard Belzer, Scarlett Benchley",
+"y": 2012
+},
+{
+"id": "tt0430942",
+"l": "The Christopher Walken Ecstatic Dance Academy",
+"q": "short",
+"s": "Quinton Flynn, Robbie Rist",
+"y": 2001
+},
+{
+"id": "tt4434140",
+"l": "Christopher Walken Takes John Travolta to Dr. Pacino",
+"q": "short",
+"s": "Tony Scarpelos",
+"y": 2012
+},
+{
+"id": "tt5547748",
+"l": "Bang Up Job: Christopher Walken Closet",
+"q": "tvSeries",
+"s": "Tyler Provincial, Mandy Stobo",
+"y": 2011
+},
+{
+"id": "tt8645976",
+"l": "Christopher White Walken",
+"q": "short",
+"s": "",
+"y": 2017
+}
+],
 "q:claudia pandolfi": [
 {
 "id": "nm0659274",
@@ -5516,6 +5574,64 @@
 "q": "movie",
 "s": "Charlie Heaton, Steven Berkoff",
 "y": 2015
+}
+],
+"q:dune parte due": [
+{
+"id": "tt15239678",
+"l": "Dune: Part Two",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2024
+},
+{
+"id": "tt31378509",
+"l": "Dune: Part Three",
+"q": "movie",
+"s": "Timothée Chalamet, Zendaya",
+"y": 2026
+},
+{
+"id": "tt1160419",
+"l": "Dune",
+"q": "movie",
+"s": "Timothée Chalamet, Rebecca Ferguson",
+"y": 2021
+},
+{
+"id": "tt3699692",
+"l": "Dude Bro Party Massacre III",
+"q": "movie",
+"s": "Alec Owen, Ben Gigli",
+"y": 2015
+},
+{
+"id": "tt32021219",
+"l": "The Resurrection of the Christ: Part Two",
+"q": "movie",
+"s": "Rupert Everett, Jaakko Ohtonen",
+"y": 2028
+},
+{
+"id": "nm1164319",
+"l": "Thiéry Dubé",
+"q": null,
+"s": "Voice Actor - Dubbing, Transformers (2007)",
+"y": null
+},
+{
+"id": "tt0287138",
+"l": "Who's Your Daddy?",
+"q": "video",
+"s": "Brandon Davis, Colleen Camp",
+"y": 2002
+},
+{
+"id": "nm13754562",
+"l": "Rani-Gabrielle Dubé Paré",
+"q": null,
+"s": "Additional Crew, Night of the Zoopocalypse (2024)",
+"y": null
 }
 ],
 "q:dune parte uno": [
