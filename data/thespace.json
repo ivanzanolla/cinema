@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T07:40+01:00",
+ "generated": "2026-12-17T13:10+01:00",
  "films": [
   {
    "title": "AVENGERS: DOOMSDAY",
@@ -30,49 +30,6 @@
    "trailer": null,
    "page": "https://www.thespacecinema.it/film/avengers-doomsday",
    "shows": [
-    {
-     "cinema": "space",
-     "date": "2026-12-17",
-     "time": "10:40",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/81582",
-     "room": "EPIC",
-     "tags": [
-      "Dolby Atmos",
-      "EPIC",
-      "HDR by Barco",
-      "Schermo più grande"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-17",
-     "time": "10:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/78350",
-     "room": "Sala 10",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-17",
-     "time": "11:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/78770",
-     "room": "Sala 6",
-     "tags": [
-      "INFINITY VISION"
-     ],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-17",
-     "time": "11:30",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/78324",
-     "room": "Sala 9",
-     "tags": [],
-     "soldOut": false
-    },
     {
      "cinema": "space",
      "date": "2026-12-17",
@@ -2137,15 +2094,6 @@
     {
      "cinema": "space",
      "date": "2026-12-17",
-     "time": "12:10",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003598/79295",
-     "room": "Sala 11",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-17",
      "time": "14:05",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003598/79281",
      "room": "Sala 7",
@@ -2817,15 +2765,6 @@
     {
      "cinema": "space",
      "date": "2026-12-17",
-     "time": "11:45",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003592/81847",
-     "room": "Sala 2",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-17",
      "time": "14:55",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003592/81848",
      "room": "Sala 2",
@@ -3060,71 +2999,6 @@
    ]
   },
   {
-   "title": "Hunger Games - L'alba sulla mietitura",
-   "originalTitle": null,
-   "director": [
-    "Francis Lawrence"
-   ],
-   "cast": [
-    "Joseph Zada",
-    "Mckenna Grace",
-    "Ralph Fiennes",
-    "Jesse Plemons",
-    "Elle Fanning",
-    "Kieran Culkin",
-    "Glenn Glose"
-   ],
-   "runtime": 158,
-   "genres": [
-    "Azione"
-   ],
-   "poster": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/11/hunger-games---l-alba-sulla-mietitura/locandina_hungergameslalbasullamietitura.jpg?rev=d0cb9742750a471eae5c2f928453140e",
-   "plot": "Hunger Games: L’alba Sulla Mietitura, l'atteso prequel della saga ti riporta a Panem, 24 anni prima degli eventi originali, per vivere la brutale Seconda Edizione della Memoria. All’alba dei 50esimi Hunger Games, il terrore avvolge i distretti: per l'anniversario, Capitol City esige il doppio dei tributi per l'arena più grandiosa e letale di sempre. ",
-   "year": null,
-   "release": "2026-11-19",
-   "rating": "t",
-   "trailer": null,
-   "page": "https://www.thespacecinema.it/film/hunger-games-l-alba-sulla-mietitura",
-   "shows": [
-    {
-     "cinema": "space",
-     "date": "2026-12-17",
-     "time": "10:35",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81964",
-     "room": "Sala 7",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-18",
-     "time": "12:50",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81937",
-     "room": "Sala 8",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-19",
-     "time": "11:00",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81900",
-     "room": "Sala 5",
-     "tags": [],
-     "soldOut": false
-    },
-    {
-     "cinema": "space",
-     "date": "2026-12-20",
-     "time": "11:20",
-     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81872",
-     "room": "Sala 2",
-     "tags": [],
-     "soldOut": false
-    }
-   ]
-  },
-  {
    "title": "LA NOTTE DELLE FRAGOLE",
    "originalTitle": null,
    "director": [
@@ -3263,6 +3137,62 @@
      "time": "12:10",
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003604/81963",
      "room": "Sala 6",
+     "tags": [],
+     "soldOut": false
+    }
+   ]
+  },
+  {
+   "title": "Hunger Games - L'alba sulla mietitura",
+   "originalTitle": null,
+   "director": [
+    "Francis Lawrence"
+   ],
+   "cast": [
+    "Joseph Zada",
+    "Mckenna Grace",
+    "Ralph Fiennes",
+    "Jesse Plemons",
+    "Elle Fanning",
+    "Kieran Culkin",
+    "Glenn Glose"
+   ],
+   "runtime": 158,
+   "genres": [
+    "Azione"
+   ],
+   "poster": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/11/hunger-games---l-alba-sulla-mietitura/locandina_hungergameslalbasullamietitura.jpg?rev=d0cb9742750a471eae5c2f928453140e",
+   "plot": "Hunger Games: L’alba Sulla Mietitura, l'atteso prequel della saga ti riporta a Panem, 24 anni prima degli eventi originali, per vivere la brutale Seconda Edizione della Memoria. All’alba dei 50esimi Hunger Games, il terrore avvolge i distretti: per l'anniversario, Capitol City esige il doppio dei tributi per l'arena più grandiosa e letale di sempre. ",
+   "year": null,
+   "release": "2026-11-19",
+   "rating": "t",
+   "trailer": null,
+   "page": "https://www.thespacecinema.it/film/hunger-games-l-alba-sulla-mietitura",
+   "shows": [
+    {
+     "cinema": "space",
+     "date": "2026-12-18",
+     "time": "12:50",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81937",
+     "room": "Sala 8",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-19",
+     "time": "11:00",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81900",
+     "room": "Sala 5",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-20",
+     "time": "11:20",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003465/81872",
+     "room": "Sala 2",
      "tags": [],
      "soldOut": false
     }
