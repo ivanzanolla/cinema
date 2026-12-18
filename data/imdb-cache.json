@@ -2182,6 +2182,29 @@
 "y": null
 }
 ],
+"q:bentornati al sud": [
+{
+"id": "tt40073520",
+"l": "Bentornati al sud",
+"q": "movie",
+"s": "Valentina Lodovini, Giovanni Esposito",
+"y": 2026
+},
+{
+"id": "tt0105792",
+"l": "Waxwork II: Lost in Time",
+"q": "movie",
+"s": "Zach Galligan, Monika Schnarre",
+"y": 1992
+},
+{
+"id": "tt0069491",
+"l": "Welcome Home Soldier Boys",
+"q": "movie",
+"s": "Joe Don Baker, Paul Koslo",
+"y": 1971
+}
+],
 "q:bill hader": [
 {
 "id": "nm0352778",
@@ -3965,6 +3988,64 @@
 "l": "Claudia Palescandolo",
 "q": null,
 "s": "Color Department, To Your Last Death (2019)",
+"y": null
+}
+],
+"q:claudio bisio": [
+{
+"id": "nm0084241",
+"l": "Claudio Bisio",
+"q": null,
+"s": "Actor, L'ultima volta che siamo stati bambini (2023)",
+"y": null
+},
+{
+"id": "nm0081702",
+"l": "Claudio Bigagli",
+"q": null,
+"s": "Actor, Leonora addio (2022)",
+"y": null
+},
+{
+"id": "nm0080811",
+"l": "Claudio Biava",
+"q": null,
+"s": "Actor, Maigret à Pigalle (1966)",
+"y": null
+},
+{
+"id": "nm0081599",
+"l": "Claudio Biern Boyd",
+"q": null,
+"s": "Producer, Dogtanian and the Three Muskehounds (1981-2024)",
+"y": null
+},
+{
+"id": "tt34384783",
+"l": "Please Call Me Claudio: The Visionary Claudio Abbado",
+"q": "movie",
+"s": "Claudio Abbado, Herbert von Karajan",
+"y": 2024
+},
+{
+"id": "nm5120851",
+"l": "Claudio Marchisio",
+"q": null,
+"s": "Voice Actor - Dubbing, Zootopia 2 (2025)",
+"y": null
+},
+{
+"id": "nm10122799",
+"l": "Claudio Bitencourt",
+"q": null,
+"s": "Director, Lament (2019)",
+"y": null
+},
+{
+"id": "nm0081931",
+"l": "Claudio Bignone",
+"q": null,
+"s": "Actor, La forza dell'amore (1998)",
 "y": null
 }
 ],
@@ -12702,6 +12783,64 @@
 "l": "Miguel Ángel Silvestre",
 "q": null,
 "s": "Sound Department, Perpetual Sadness (2014)",
+"y": null
+}
+],
+"q:luca miniero": [
+{
+"id": "nm0591362",
+"l": "Luca Miniero",
+"q": null,
+"s": "Director, Welcome to the South (2010)",
+"y": null
+},
+{
+"id": "nm10223299",
+"l": "Lucas Minier",
+"q": null,
+"s": "Camera and Electrical Department, Lupin (2021)",
+"y": null
+},
+{
+"id": "tt0970411",
+"l": "City of Ember",
+"q": "movie",
+"s": "Saoirse Ronan, Toby Jones",
+"y": 2008
+},
+{
+"id": "tt0398203",
+"l": "La miniera di luce",
+"q": "short",
+"s": "",
+"y": 1950
+},
+{
+"id": "tt0088961",
+"l": "Creature",
+"q": "movie",
+"s": "Stan Ivar, Wendy Schaal",
+"y": 1985
+},
+{
+"id": "nm8862413",
+"l": "Lucía Montero",
+"q": null,
+"s": "Actress, La plaza del pueblo (2018)",
+"y": null
+},
+{
+"id": "tt0047013",
+"l": "Garden of Evil",
+"q": "movie",
+"s": "Gary Cooper, Susan Hayward",
+"y": 1954
+},
+{
+"id": "nm14576382",
+"l": "Luca DiCiero",
+"q": null,
+"s": "Actor, Judge No Book (2026)",
 "y": null
 }
 ],
@@ -21760,6 +21899,22 @@
 "q": "movie",
 "s": "Owen Wilson, Rachel McAdams",
 "y": 2011
+}
+],
+"q:valentina lodovini": [
+{
+"id": "nm1779438",
+"l": "Valentina Lodovini",
+"q": null,
+"s": "Actress, Welcome to the South (2010)",
+"y": null
+},
+{
+"id": "nm17840578",
+"l": "Valentina Ludovini",
+"q": null,
+"s": "Voice Actor - Dubbing, Coco (2017)",
+"y": null
 }
 ],
 "q:valentino picone": [
