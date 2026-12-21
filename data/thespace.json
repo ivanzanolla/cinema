@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T07:40+01:00",
+ "generated": "2026-12-21T13:10+01:00",
  "films": [
   {
    "title": "AVENGERS: DOOMSDAY",
@@ -1365,6 +1365,106 @@
       "Schermo più grande"
      ],
      "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "11:00",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/82089",
+     "room": "Sala 5",
+     "tags": [
+      "VOS"
+     ],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "11:20",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/82077",
+     "room": "EPIC",
+     "tags": [
+      "Dolby Atmos",
+      "EPIC",
+      "HDR by Barco",
+      "Schermo più grande"
+     ],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "14:50",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/82078",
+     "room": "EPIC",
+     "tags": [
+      "Dolby Atmos",
+      "EPIC",
+      "HDR by Barco",
+      "Schermo più grande"
+     ],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "17:10",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/78367",
+     "room": "Sala 12",
+     "tags": [
+      "INFINITY VISION"
+     ],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "18:20",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/82079",
+     "room": "EPIC",
+     "tags": [
+      "Dolby Atmos",
+      "EPIC",
+      "HDR by Barco",
+      "Schermo più grande"
+     ],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "19:00",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/82085",
+     "room": "Sala 2",
+     "tags": [
+      "VOS"
+     ],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "21:00",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/78368",
+     "room": "Sala 12",
+     "tags": [
+      "INFINITY VISION"
+     ],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "21:45",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003467/78357",
+     "room": "EPIC",
+     "tags": [
+      "Dolby Atmos",
+      "EPIC",
+      "HDR by Barco",
+      "Schermo più grande"
+     ],
+     "soldOut": false
     }
    ]
   },
@@ -1721,6 +1821,33 @@
      "room": "Sala 7",
      "tags": [],
      "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "15:20",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003598/82080",
+     "room": "Sala 7",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "18:40",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003598/82081",
+     "room": "Sala 7",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "22:00",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003598/81550",
+     "room": "Sala 7",
+     "tags": [],
+     "soldOut": false
     }
    ]
   },
@@ -1997,6 +2124,24 @@
      "room": "Sala 5",
      "tags": [],
      "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "17:40",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003592/82086",
+     "room": "Sala 5",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "20:50",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003592/82087",
+     "room": "Sala 5",
+     "tags": [],
+     "soldOut": false
     }
    ]
   },
@@ -2202,6 +2347,42 @@
      "room": "Sala 4",
      "tags": [],
      "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "16:10",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003799/81542",
+     "room": "Sala 4",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "18:50",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003799/81543",
+     "room": "Sala 4",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "20:15",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003799/82115",
+     "room": "Sala 9",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "21:30",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003799/81544",
+     "room": "Sala 4",
+     "tags": [],
+     "soldOut": false
     }
    ]
   },
@@ -2218,7 +2399,7 @@
    "cast": [
     "Jake Kasdan"
    ],
-   "runtime": 117,
+   "runtime": 121,
    "genres": [
     "Azione"
    ],
@@ -2301,6 +2482,42 @@
      "room": "Sala 3",
      "tags": [],
      "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "15:30",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003605/82083",
+     "room": "Sala 3",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "17:00",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003605/82112",
+     "room": "Sala 10",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "18:30",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003605/81734",
+     "room": "Sala 3",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "21:30",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003605/82084",
+     "room": "Sala 3",
+     "tags": [],
+     "soldOut": false
     }
    ]
   },
@@ -2364,6 +2581,62 @@
      "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003800/81833",
      "room": "Sala 10",
      "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "17:45",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003800/82082",
+     "room": "Sala 9",
+     "tags": [],
+     "soldOut": false
+    },
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "20:00",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003800/81832",
+     "room": "Sala 10",
+     "tags": [],
+     "soldOut": false
+    }
+   ]
+  },
+  {
+   "title": "OCEANIA (LIVE ACTION 2026)",
+   "originalTitle": null,
+   "director": [
+    "Thomas Kail"
+   ],
+   "cast": [
+    "Catherine Laga'aia",
+    "Dwayne Johnson",
+    "Frankie Adams",
+    "Rena Owen",
+    "John Tui"
+   ],
+   "runtime": 116,
+   "genres": [
+    "Animazione"
+   ],
+   "poster": "https://www.thespacecinema.it/-/media/the-space-cinema/schede-film/2026/08/oceania-live-action/locandina_oceania.jpg?rev=448acb4286df4f2dbd1ead9cb4e01a9d",
+   "plot": "Nell'adattamento live-action Disney dell'acclamata avventura animata candidata all'Oscar®, Vaiana (Catherine Lagaʻaia) risponde al richiamo dell'oceano e, per la prima volta, viaggia oltre la barriera corallina dell’isola di Motunui con il famigerato semidio Maui (Dwayne Johnson) in un viaggio indimenticabile per riportare la prosperità al suo popolo.",
+   "year": null,
+   "release": "2026-08-19",
+   "rating": "t",
+   "trailer": null,
+   "page": "https://www.thespacecinema.it/film/oceania-live-action-2026",
+   "shows": [
+    {
+     "cinema": "space",
+     "date": "2026-12-27",
+     "time": "10:40",
+     "url": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1009/HO00003471/81552",
+     "room": "Sala 11",
+     "tags": [
+      "CINEMAPARK"
+     ],
      "soldOut": false
     }
    ]
