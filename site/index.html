@@ -74,6 +74,7 @@ main{padding:16px 0 60px}
 .cgroup{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 .clabel{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--text);width:100%;letter-spacing:.01em}
 .clabel span.pl{color:var(--dim);font-weight:400}
+.clabel .bl{margin-left:auto;display:flex;gap:10px;font-weight:400}
 .dayl{font-size:12px;font-weight:700;color:var(--text);text-transform:capitalize;margin-top:4px}
 .time{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:5px 10px 4px;min-width:62px;transition:border-color .15s,background .15s}
 .time:hover{border-color:var(--accent);background:#2a2520}
@@ -202,7 +203,7 @@ function renderFooter(){
     if (s.ok && !s.stale) return `<span><span class="dot" style="display:inline-block;background:var(--${c.id})"></span> <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a>: ${s.films} film, ${s.shows} spettacoli</span>`;
     return `<span class="warn">${esc(c.name)}: ${s.stale ? "dati dell'ultimo aggiornamento riuscito" : "non disponibile"} (${esc(s.error||"errore")})</span>`;
   }).join("");
-  $("#footer").innerHTML = `<div class="st">${st}</div>Orari presi dai siti dei cinema, aggiornati ogni giorno. Il biglietto si compra sul sito del cinema: verifica sempre lì orario e sala. L'orario di fine è indicativo (durata del film, senza pubblicità).`;
+  $("#footer").innerHTML = `<div class="st">${st}</div>Orari presi dai siti dei cinema, aggiornati ogni giorno. Il biglietto si compra sul sito del cinema (o su <a href="https://www.iltuoticket.it/" target="_blank" rel="noopener">iltuoticket.it</a>): verifica sempre lì orario e sala. L'orario di fine è indicativo (durata del film, senza pubblicità).`;
 }
 
 function matchesQuery(f, q){
@@ -232,7 +233,7 @@ function showsHtml(f, shows){
       const days = [...new Set(cs.map(s => s.date))];
       inner = days.map(d => `<div class="dayl" style="width:100%">${dayLabel(d)}</div>` + cs.filter(s => s.date === d).map(s => timeBtn(s, f)).join("")).join("");
     } else inner = cs.map(s => timeBtn(s, f)).join("");
-    return `<div class="cgroup"><div class="clabel"><span class="dot" style="background:var(--${c})"></span>${esc(cin.name)} <span class="pl">${esc(cin.place)}</span></div>${inner}</div>`;
+    return `<div class="cgroup"><div class="clabel"><span class="dot" style="background:var(--${c})"></span>${esc(cin.name)} <span class="pl">${esc(cin.place)}</span><span class="bl"><a href="${esc(cin.url)}" target="_blank" rel="noopener">Sito cinema</a><a href="https://www.iltuoticket.it/" target="_blank" rel="noopener">iltuoticket</a></span></div>${inner}</div>`;
   }).join("");
 }
 
