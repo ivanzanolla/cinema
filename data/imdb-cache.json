@@ -145,6 +145,57 @@
 "y": 1959
 }
 ],
+"q:aaron taylor johnson": [
+{
+"id": "nm1093951",
+"l": "Aaron Taylor-Johnson",
+"q": null,
+"s": "Actor, Nocturnal Animals (2016)",
+"y": null
+},
+{
+"id": "tt42028893",
+"l": "Untitled David Leitch/Aaron Taylor-Johnson Project",
+"q": "movie",
+"s": "",
+"y": null
+},
+{
+"id": "nm9736340",
+"l": "Devin Johnson",
+"q": null,
+"s": "Actress, We Are Your Pals (2021)",
+"y": null
+},
+{
+"id": "nm7082463",
+"l": "Caroline Taylor-Johnson",
+"q": null,
+"s": "Actress, Untitled: White (2014)",
+"y": null
+},
+{
+"id": "nm2264811",
+"l": "Kristen Taylor Johnson",
+"q": null,
+"s": "Actress, ALF (1987)",
+"y": null
+},
+{
+"id": "nm4901068",
+"l": "Harrison Taylor Johnson",
+"q": null,
+"s": "Costume and Wardrobe Department, Hollywood Zombies (2011)",
+"y": null
+},
+{
+"id": "nm9836991",
+"l": "Devin Taylor Johnson",
+"q": null,
+"s": null,
+"y": null
+}
+],
 "q:agata christian delitto sulle nevi": [
 {
 "id": "tt36396485",
@@ -327,6 +378,64 @@
 "l": "Dana Boden",
 "q": null,
 "s": "Actor, Zayn feat. Sia: Dusk Till Dawn (2017)",
+"y": null
+}
+],
+"q:alban lenoir": [
+{
+"id": "nm1839955",
+"l": "Alban Lenoir",
+"q": null,
+"s": "Actor, Taken (2008)",
+"y": null
+},
+{
+"id": "nm0502143",
+"l": "Jean Lenoir",
+"q": null,
+"s": "Soundtrack, Midnight in Paris (2011)",
+"y": null
+},
+{
+"id": "nm7030759",
+"l": "Alban Lendorf",
+"q": null,
+"s": "Actor, The Shadow in My Eye (2021)",
+"y": null
+},
+{
+"id": "nm0818575",
+"l": "Hilde Spiel",
+"q": null,
+"s": "Writer, BBC2 Play of the Week (1977)",
+"y": null
+},
+{
+"id": "nm3759199",
+"l": "Bea Billany",
+"q": null,
+"s": "Actress, Yu-Gi-Oh! The Abridged Series (2006-2021)",
+"y": null
+},
+{
+"id": "nm13277529",
+"l": "Alan Benoit",
+"q": null,
+"s": "Producer, Something About Love (2021)",
+"y": null
+},
+{
+"id": "nm9641333",
+"l": "Benoit Galban",
+"q": null,
+"s": "Production Management, Carved by the wind (2024)",
+"y": null
+},
+{
+"id": "nm3842326",
+"l": "Alan Lenoir",
+"q": null,
+"s": "Production Department, Grandad (1979)",
 "y": null
 }
 ],
@@ -3246,6 +3355,15 @@
 "y": null
 }
 ],
+"q:cambiare lacqua ai fiori": [
+{
+"id": "tt29122074",
+"l": "Violette",
+"q": "movie",
+"s": "Leïla Bekhti, Matthias Schoenaerts",
+"y": 2026
+}
+],
 "q:cameron britton": [
 {
 "id": "nm5866359",
@@ -5577,6 +5695,64 @@
 "l": "Ride or Die",
 "q": "movie",
 "s": "Keke Palmer, Marlon Wayans",
+"y": null
+}
+],
+"q:dominique pinon": [
+{
+"id": "nm0684500",
+"l": "Dominique Pinon",
+"q": null,
+"s": "Actor, Delicatessen (1991)",
+"y": null
+},
+{
+"id": "tt43351311",
+"l": "Alien Resurrection: Audio Commentary with Jean-Pierre Jeunet, Herve Schneid, Alec Gillis, Tom Woodruff Jr, Pitof, Sylvain Despretz, Ron Perlman, Dominique Piñon and Leland Orser",
+"q": "video",
+"s": "Jean-Pierre Jeunet, Hervé Schneid",
+"y": 2003
+},
+{
+"id": "nm0683851",
+"l": "Dominique Pinassi",
+"q": null,
+"s": "Actress, Nobody Knows Anything! (2003)",
+"y": null
+},
+{
+"id": "nm6576109",
+"l": "Dominique Pieb",
+"q": null,
+"s": "Editorial Department, They Cloned Tyrone (2023)",
+"y": null
+},
+{
+"id": "nm6483846",
+"l": "Dominique Pinot",
+"q": null,
+"s": "Sound Department, Petits secrets en famille (2019)",
+"y": null
+},
+{
+"id": "nm13494836",
+"l": "Dominique Pitts",
+"q": null,
+"s": "Actress, Devexity (2021)",
+"y": null
+},
+{
+"id": "nm0681282",
+"l": "Dominique Piat",
+"q": null,
+"s": "Script and Continuity Department, Paris, Je T'aime (2006)",
+"y": null
+},
+{
+"id": "nm0682986",
+"l": "Dominique Pifarely",
+"q": null,
+"s": "Actress, The Student (1988)",
 "y": null
 }
 ],
@@ -10679,6 +10855,64 @@
 "y": 2000
 }
 ],
+"q:jean pierre jeunet": [
+{
+"id": "nm0000466",
+"l": "Jean-Pierre Jeunet",
+"q": null,
+"s": "Director, A Very Long Engagement (2004)",
+"y": null
+},
+{
+"id": "tt42219285",
+"l": "Amélie: An Intimate Chat with Jean-Pierre Jeunet",
+"q": "video",
+"s": "Jean-Pierre Jeunet",
+"y": 2001
+},
+{
+"id": "tt0380188",
+"l": "The Archives of Jean-Pierre Jeunet",
+"q": "video",
+"s": "Marc Amyot, Geneviève Brunet",
+"y": 2001
+},
+{
+"id": "tt43351311",
+"l": "Alien Resurrection: Audio Commentary with Jean-Pierre Jeunet, Herve Schneid, Alec Gillis, Tom Woodruff Jr, Pitof, Sylvain Despretz, Ron Perlman, Dominique Piñon and Leland Orser",
+"q": "video",
+"s": "Jean-Pierre Jeunet, Hervé Schneid",
+"y": 2003
+},
+{
+"id": "tt3822742",
+"l": "Le train où vont les choses: les coulisses de T.S. Spivet",
+"q": "video",
+"s": "Helena Bonham Carter, Kyle Catlett",
+"y": 2014
+},
+{
+"id": "tt0461412",
+"l": "A Year at the Front: Behind the Scenes of 'A Very Long Engagement'",
+"q": "video",
+"s": "Jean-Pierre Jeunet, Audrey Tautou",
+"y": 2005
+},
+{
+"id": "nm0289590",
+"l": "Jeupeu",
+"q": null,
+"s": "Actor, The Women on the 6th Floor (2010)",
+"y": null
+},
+{
+"id": "tt12462706",
+"l": "Jean-Pierre Gorin, encore un effort pour être cinématonné",
+"q": "short",
+"s": "Jean-Pierre Gorin",
+"y": 2005
+}
+],
 "q:jefferson white": [
 {
 "id": "nm6366417",
@@ -13212,6 +13446,43 @@
 "y": null
 }
 ],
+"q:leila bekhti": [
+{
+"id": "nm1871951",
+"l": "Leïla Bekhti",
+"q": null,
+"s": "Actress, Paris, Je T'aime (2006)",
+"y": null
+},
+{
+"id": "tt35353887",
+"l": "Grand Corps Malade & Leïla Bekhti: Le sens de la famille",
+"q": "musicVideo",
+"s": "Leïla Bekhti, Grand Corps Malade",
+"y": 2021
+},
+{
+"id": "tt31867166",
+"l": "Portrait of Leïla Bekhti",
+"q": "short",
+"s": "Leïla Bekhti",
+"y": 2014
+},
+{
+"id": "nm16923636",
+"l": "Lella Berti",
+"q": null,
+"s": "Actress, Il Figlio Di Dracula (1960)",
+"y": null
+},
+{
+"id": "nm6995381",
+"l": "Leila Bekauri",
+"q": null,
+"s": "Actor, The Search (2014)",
+"y": null
+}
+],
 "q:leo gullotta e marina confalone": [],
 "q:leonard rossiter": [
 {
@@ -13358,6 +13629,64 @@
 "l": "Valentin Petrillo Lopez",
 "q": null,
 "s": "Director, Ojo de águila (2018)",
+"y": null
+}
+],
+"q:lily rose depp": [
+{
+"id": "nm6675440",
+"l": "Lily-Rose Depp",
+"q": null,
+"s": "Actress, Nosferatu (2024)",
+"y": null
+},
+{
+"id": "tt28298928",
+"l": "The Weeknd, Jennie & Lily-Rose Depp: One of the Girls",
+"q": "musicVideo",
+"s": "Lily-Rose Depp, Jennie Kim",
+"y": 2023
+},
+{
+"id": "nm4454799",
+"l": "Emily Delahunty",
+"q": null,
+"s": "Actress, Project Mc² (2017)",
+"y": null
+},
+{
+"id": "nm5391021",
+"l": "Lilly Rose Debos",
+"q": null,
+"s": "Actress, Detroit: Become Human (2018)",
+"y": null
+},
+{
+"id": "nm18390153",
+"l": "Emily Rose DeMartino",
+"q": null,
+"s": "Actress, FBI (2026)",
+"y": null
+},
+{
+"id": "nm1291856",
+"l": "Emily Rose Debinie",
+"q": null,
+"s": "Voice Actor, Dune: Part Two (2024)",
+"y": null
+},
+{
+"id": "nm10233994",
+"l": "Lily-Rose Ditchburn",
+"q": null,
+"s": "Actress, Tolerance (2018)",
+"y": null
+},
+{
+"id": "nm13512318",
+"l": "Lily Rose Demuria",
+"q": null,
+"s": "Actress, Compatible (2022)",
 "y": null
 }
 ],
@@ -14812,6 +15141,22 @@
 "y": 2023
 }
 ],
+"q:matthias schoenaerts": [
+{
+"id": "nm0774386",
+"l": "Matthias Schoenaerts",
+"q": null,
+"s": "Actor, Rust and Bone (2012)",
+"y": null
+},
+{
+"id": "nm7638438",
+"l": "Daniel Matthias Schönegger",
+"q": null,
+"s": "Visual Effects, Finch (2021)",
+"y": null
+}
+],
 "q:maurizio lombardi": [
 {
 "id": "nm4392084",
@@ -15289,6 +15634,15 @@
 "l": "Megan Waterman",
 "q": null,
 "s": null,
+"y": null
+}
+],
+"q:melvil poupaud": [
+{
+"id": "nm0693799",
+"l": "Melvil Poupaud",
+"q": null,
+"s": "Actor, Laurence Anyways (2012)",
 "y": null
 }
 ],
@@ -19021,6 +19375,64 @@
 "y": null
 }
 ],
+"q:robert eggers": [
+{
+"id": "nm3211470",
+"l": "Robert Eggers",
+"q": null,
+"s": "Director, The Lighthouse (2019)",
+"y": null
+},
+{
+"id": "tt18528210",
+"l": "A Puritan Nightmare: A New Interview with Robert Eggers",
+"q": "video",
+"s": "Robert Eggers",
+"y": 2022
+},
+{
+"id": "nm0250912",
+"l": "Robert Egger",
+"q": null,
+"s": "Actor, Alert (2024)",
+"y": null
+},
+{
+"id": "nm10960118",
+"l": "Robert Eggert",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "nm0736990",
+"l": "Kasey Rogers",
+"q": null,
+"s": "Actress, Strangers on a Train (1951)",
+"y": null
+},
+{
+"id": "nm0005577",
+"l": "Portia de Rossi",
+"q": null,
+"s": "Actress, Arrested Development (2003-2019)",
+"y": null
+},
+{
+"id": "nm0001731",
+"l": "Sam Shepard",
+"q": null,
+"s": "Actor, August: Osage County (2013)",
+"y": null
+},
+{
+"id": "nm0600915",
+"l": "Ashleigh Aston Moore",
+"q": null,
+"s": "Actress, Now and Then (1995)",
+"y": null
+}
+],
 "q:rocky 50 anniversario": [
 {
 "id": "tt26231144",
@@ -20343,6 +20755,64 @@
 "l": "Kang Seung-ho",
 "q": null,
 "s": "Actor, House of the Seasons (2023)",
+"y": null
+}
+],
+"q:sergio castellitto": [
+{
+"id": "nm0144812",
+"l": "Sergio Castellitto",
+"q": null,
+"s": "Actor, The Chronicles of Narnia: Prince Caspian (2008)",
+"y": null
+},
+{
+"id": "nm1525783",
+"l": "Sergio Castellanos",
+"q": null,
+"s": "Actor, Everybody Knows (2018)",
+"y": null
+},
+{
+"id": "nm18830783",
+"l": "Sergio Castello",
+"q": null,
+"s": "Director, Do not sleep (2030)",
+"y": null
+},
+{
+"id": "nm0144678",
+"l": "Sergio Castellani",
+"q": null,
+"s": "Producer, Iron Horsemen (1994)",
+"y": null
+},
+{
+"id": "nm0144830",
+"l": "Sergio Castellote",
+"q": null,
+"s": "Producer, Visitor (2021)",
+"y": null
+},
+{
+"id": "nm12597785",
+"l": "Sergio Castellini",
+"q": null,
+"s": "Actor, The Ceremony of the Senses (1979)",
+"y": null
+},
+{
+"id": "nm11199180",
+"l": "Sergio Castell",
+"q": null,
+"s": "Cinematographer, Extrasensorial (2020)",
+"y": null
+},
+{
+"id": "nm5565698",
+"l": "Sergio Castellanos",
+"q": null,
+"s": "Actor, Antes de la Quemazon (2013)",
 "y": null
 }
 ],
@@ -23882,6 +24352,64 @@
 "y": null
 }
 ],
+"q:werwulf": [
+{
+"id": "tt35514120",
+"l": "Werwulf",
+"q": "movie",
+"s": "Aaron Taylor-Johnson, Bodhi Rae Breathnach",
+"y": 2026
+},
+{
+"id": "tt38785388",
+"l": "Werwulf: A Game Gone Wrong",
+"q": "short",
+"s": "Jasmine Hans, Mario Mánica",
+"y": 2025
+},
+{
+"id": "tt0442933",
+"l": "Beowulf",
+"q": "movie",
+"s": "Ray Winstone, Crispin Glover",
+"y": 2007
+},
+{
+"id": "tt15318872",
+"l": "Werewolf by Night",
+"q": "tvMovie",
+"s": "Gael García Bernal, Laura Donnelly",
+"y": 2022
+},
+{
+"id": "tt0082010",
+"l": "An American Werewolf in London",
+"q": "movie",
+"s": "David Naughton, Jenny Agutter",
+"y": 1981
+},
+{
+"id": "tt27805235",
+"l": "Werewolf",
+"q": "movie",
+"s": "",
+"y": null
+},
+{
+"id": "nm1715275",
+"l": "Noureen DeWulf",
+"q": null,
+"s": "Actress, Ghosts of Girlfriends Past (2009)",
+"y": null
+},
+{
+"id": "in0000120",
+"l": "Werewolf Horror",
+"q": null,
+"s": "Subgenre",
+"y": null
+}
+],
 "q:wes wing": [
 {
 "id": "nm14090683",
@@ -24100,6 +24628,64 @@
 "q": "movie",
 "s": "Barbara Sukowa, Axel Milberg",
 "y": 2012
+}
+],
+"q:willem dafoe": [
+{
+"id": "nm0000353",
+"l": "Willem Dafoe",
+"q": null,
+"s": "Actor, Spider-Man (2002)",
+"y": null
+},
+{
+"id": "tt28611844",
+"l": "Willem Dafoe",
+"q": "short",
+"s": "Kristoffer Borgli, Greer Cohen",
+"y": 2023
+},
+{
+"id": "tt5370768",
+"l": "Remembering Mississippi Burning: An Interview with Willem Dafoe",
+"q": "video",
+"s": "",
+"y": 2015
+},
+{
+"id": "tt37868739",
+"l": "Willem Dafoe Video Portrait",
+"q": "video",
+"s": "",
+"y": 2008
+},
+{
+"id": "tt2495470",
+"l": "In Conversation with Willem Dafoe",
+"q": "video",
+"s": "Willem Dafoe, Richard Mortiboys",
+"y": 2012
+},
+{
+"id": "tt13600038",
+"l": "The Guardian Interview with Willem Dafoe",
+"q": "video",
+"s": "Jonathan Romney, Willem Dafoe",
+"y": 1998
+},
+{
+"id": "nm8062072",
+"l": "Willem Dalby",
+"q": null,
+"s": "Actor, The Favourite (2018)",
+"y": null
+},
+{
+"id": "nm3663334",
+"l": "Willem Lee",
+"q": null,
+"s": "Writer, The Loyalist (2015)",
+"y": null
 }
 ],
 "q:william sylvester": [
