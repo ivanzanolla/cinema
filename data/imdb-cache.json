@@ -1317,6 +1317,15 @@
 "y": null
 }
 ],
+"q:anouk grinberg": [
+{
+"id": "nm0342393",
+"l": "Anouk Grinberg",
+"q": null,
+"s": "Actress, My Man (1996)",
+"y": null
+}
+],
 "q:anthony ippolito": [
 {
 "id": "nm3067471",
@@ -2874,6 +2883,15 @@
 "l": "Dan Bothe",
 "q": null,
 "s": "Art Department, The Next Three Days (2010)",
+"y": null
+}
+],
+"q:bodhi rae breathnach": [
+{
+"id": "nm11417004",
+"l": "Bodhi Rae Breathnach",
+"q": null,
+"s": "Actress, Shelter (2026)",
 "y": null
 }
 ],
@@ -12844,6 +12862,64 @@
 "y": null
 }
 ],
+"q:kate dickie": [
+{
+"id": "nm0225483",
+"l": "Kate Dickie",
+"q": null,
+"s": "Actress, Red Road (2006)",
+"y": null
+},
+{
+"id": "nm17401201",
+"l": "Kate Dickie",
+"q": null,
+"s": null,
+"y": null
+},
+{
+"id": "nm5212163",
+"l": "Katie Dickie",
+"q": null,
+"s": "Actress, Vincent (2012)",
+"y": null
+},
+{
+"id": "tt29377511",
+"l": "The Fickle Finger of Fate",
+"q": "movie",
+"s": "Rubén Blades, Renoly Santiago",
+"y": null
+},
+{
+"id": "nm0175042",
+"l": "Katherine Connella",
+"q": null,
+"s": "Actress, Two Days at a Time (1995)",
+"y": null
+},
+{
+"id": "nm4438576",
+"l": "Kate Dickson",
+"q": null,
+"s": "Actress, Race for the White House (2020)",
+"y": null
+},
+{
+"id": "tt1687276",
+"l": "Jackie Goldberg Private Dick",
+"q": "movie",
+"s": "Jackie Mason, Antony Del Rio",
+"y": 2011
+},
+{
+"id": "nm1952022",
+"l": "Kate Dick",
+"q": null,
+"s": "Production Department, Parallax (2004)",
+"y": null
+}
+],
 "q:kate harbour": [
 {
 "id": "nm0361957",
@@ -16978,6 +17054,64 @@
 "l": "Natsumi Taguchi",
 "q": null,
 "s": "Actress, JK Ninja Girls (2017)",
+"y": null
+}
+],
+"q:ned dennehy": [
+{
+"id": "nm0219329",
+"l": "Ned Dennehy",
+"q": null,
+"s": "Actor, Good Omens (2019)",
+"y": null
+},
+{
+"id": "nm0448012",
+"l": "Edgar Kennedy",
+"q": null,
+"s": "Actor, Duck Soup (1933)",
+"y": null
+},
+{
+"id": "nm0448305",
+"l": "Robert F. Kennedy",
+"q": null,
+"s": "Writer, The Missiles of October (1974)",
+"y": null
+},
+{
+"id": "nm0448356",
+"l": "Ted Kennedy",
+"q": null,
+"s": "Actor, Chicago Hope (1997)",
+"y": null
+},
+{
+"id": "nm0672127",
+"l": "Edmund Penney",
+"q": null,
+"s": "Director, Walls of Fire (1971)",
+"y": null
+},
+{
+"id": "nm1382376",
+"l": "Ed Dennehy",
+"q": null,
+"s": "Actor, Caesar & Otto in the House of Dracula (2009)",
+"y": null
+},
+{
+"id": "tt10398338",
+"l": "Joanne Dennehy: Serial Killer",
+"q": "tvMovie",
+"s": "Susanna Reid, Michelle Bowles",
+"y": 2019
+},
+{
+"id": "nm7890850",
+"l": "Joanna Dennehy",
+"q": null,
+"s": "Self, Meet the Psychopaths (2015)",
 "y": null
 }
 ],
